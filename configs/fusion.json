@@ -1,0 +1,26 @@
+{
+  "mode": "dynamic",
+  "model_weight": {
+    "BP": 0.94,
+    "CC": 0.55,
+    "MF": 0.76
+  },
+  "a": {
+    "BP": 0.45,
+    "CC": 0.45,
+    "MF": 0.25
+  },
+  "k": {
+    "BP": 1.5,
+    "CC": 4.0,
+    "MF": 5.0
+  },
+  "threshold": 0.0,
+  "top_terms": null,
+  "cc_identity_center": null,
+  "term_gate_centers": {
+    "MF": 0.7960646557439325,
+    "BP": 0.8050323134754137,
+    "CC": 0.8254660541564589
+  }
+}

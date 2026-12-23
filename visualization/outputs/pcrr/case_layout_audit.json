@@ -1,0 +1,273 @@
+{
+  "text": [
+    {
+      "go_id": "GO:0005575",
+      "kind": "id",
+      "original_name": "cellular_component",
+      "display": "GO:0005575",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0005575",
+      "kind": "name",
+      "original_name": "cellular_component",
+      "display": "cellular component",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0005622",
+      "kind": "id",
+      "original_name": "intracellular anatomical structure",
+      "display": "GO:0005622",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0005622",
+      "kind": "name",
+      "original_name": "intracellular anatomical structure",
+      "display": "intracellular\nanatomical structure",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0005737",
+      "kind": "id",
+      "original_name": "cytoplasm",
+      "display": "GO:0005737",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0005737",
+      "kind": "name",
+      "original_name": "cytoplasm",
+      "display": "cytoplasm",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0005777",
+      "kind": "id",
+      "original_name": "peroxisome",
+      "display": "GO:0005777",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0005777",
+      "kind": "name",
+      "original_name": "peroxisome",
+      "display": "peroxisome",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0005783",
+      "kind": "id",
+      "original_name": "endoplasmic reticulum",
+      "display": "GO:0005783",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0005783",
+      "kind": "name",
+      "original_name": "endoplasmic reticulum",
+      "display": "endoplasmic\nreticulum",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0012505",
+      "kind": "id",
+      "original_name": "endomembrane system",
+      "display": "GO:0012505",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0012505",
+      "kind": "name",
+      "original_name": "endomembrane system",
+      "display": "endomembrane\nsystem",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0042579",
+      "kind": "id",
+      "original_name": "microbody",
+      "display": "GO:0042579",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0042579",
+      "kind": "name",
+      "original_name": "microbody",
+      "display": "microbody",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0110165",
+      "kind": "id",
+      "original_name": "cellular anatomical structure",
+      "display": "GO:0110165",
+      "fits": true
+    },
+    {
+      "go_id": "GO:0110165",
+      "kind": "name",
+      "original_name": "cellular anatomical structure",
+      "display": "cellular anatomical\nstructure",
+      "fits": true
+    }
+  ],
+  "arrows": [
+    {
+      "child": "GO:0005622",
+      "parent": "GO:0110165",
+      "vertices": [
+        [
+          99.51622418879056,
+          282.0
+        ],
+        [
+          99.51622418879056,
+          290.4
+        ],
+        [
+          240.94926253687316,
+          290.4
+        ],
+        [
+          240.94926253687316,
+          306.0
+        ]
+      ]
+    },
+    {
+      "child": "GO:0005737",
+      "parent": "GO:0110165",
+      "vertices": [
+        [
+          290.5486725663717,
+          272.25
+        ],
+        [
+          290.5486725663717,
+          289.125
+        ],
+        [
+          290.5486725663717,
+          289.125
+        ],
+        [
+          290.5486725663717,
+          306.0
+        ]
+      ]
+    },
+    {
+      "child": "GO:0012505",
+      "parent": "GO:0110165",
+      "vertices": [
+        [
+          481.58112094395284,
+          282.0
+        ],
+        [
+          481.58112094395284,
+          297.6
+        ],
+        [
+          340.1480825958702,
+          297.6
+        ],
+        [
+          340.1480825958702,
+          306.0
+        ]
+      ]
+    },
+    {
+      "child": "GO:0005777",
+      "parent": "GO:0042579",
+      "vertices": [
+        [
+          290.5486725663717,
+          72.0
+        ],
+        [
+          290.5486725663717,
+          88.875
+        ],
+        [
+          481.58112094395284,
+          88.875
+        ],
+        [
+          481.58112094395284,
+          105.75
+        ]
+      ]
+    },
+    {
+      "child": "GO:0005783",
+      "parent": "GO:0005737",
+      "vertices": [
+        [
+          99.51622418879056,
+          177.0
+        ],
+        [
+          99.51622418879056,
+          188.8125
+        ],
+        [
+          240.94926253687316,
+          188.8125
+        ],
+        [
+          240.94926253687316,
+          210.75
+        ]
+      ]
+    },
+    {
+      "child": "GO:0042579",
+      "parent": "GO:0005737",
+      "vertices": [
+        [
+          481.58112094395284,
+          167.25
+        ],
+        [
+          481.58112094395284,
+          195.525
+        ],
+        [
+          340.1480825958702,
+          195.525
+        ],
+        [
+          340.1480825958702,
+          210.75
+        ]
+      ]
+    },
+    {
+      "child": "GO:0110165",
+      "parent": "GO:0005575",
+      "vertices": [
+        [
+          290.5486725663717,
+          387.0
+        ],
+        [
+          290.5486725663717,
+          399.0
+        ],
+        [
+          290.5486725663717,
+          399.0
+        ],
+        [
+          290.5486725663717,
+          411.0
+        ]
+      ]
+    }
+  ],
+  "notes": "Full labels; underscores displayed as spaces; child-to-parent arrows with separate input ports; no term or edge changes."
+}

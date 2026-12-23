@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "OntoGAR"
+version = "1.0.0"
+description = "OntoGAR: Ontology-Guided Autoregressive Generation with Protein-Conditioned Retrieval and Refinement for Protein Function Prediction"
+readme = "README.md"
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,2026 @@
+[
+  {
+    "protein_id": "Q6LA53",
+    "aspect": "BP",
+    "gene": "aar2",
+    "nodes": {
+      "GO:0000375": {
+        "name": "RNA splicing, via transesterification reactions",
+        "ia": 0.2267382766108038,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0000377": {
+        "name": "RNA splicing, via transesterification reactions with bulged adenosine as nucleophile",
+        "ia": 0.03997647571093864,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0000398": {
+        "name": "mRNA splicing, via spliceosome",
+        "ia": 0.011450020743538071,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0006139": {
+        "name": "nucleobase-containing compound metabolic process",
+        "ia": 1.3451050869246293,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0006396": {
+        "name": "RNA processing",
+        "ia": 0.5348772692848471,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0006397": {
+        "name": "mRNA processing",
+        "ia": 0.10475238982152596,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0008150": {
+        "name": "biological_process",
+        "ia": 0.0,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0008152": {
+        "name": "metabolic process",
+        "ia": 1.0303933048695206,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0008380": {
+        "name": "RNA splicing",
+        "ia": 1.4310295320467452,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0009058": {
+        "name": "biosynthetic process",
+        "ia": 0.9420543016859351,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0009059": {
+        "name": "macromolecule biosynthetic process",
+        "ia": 0.027953687757752175,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0009987": {
+        "name": "cellular process",
+        "ia": 0.4601872714107929,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0010467": {
+        "name": "gene expression",
+        "ia": 0.3418319135422567,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0016070": {
+        "name": "RNA metabolic process",
+        "ia": 0.5899269356027561,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0016071": {
+        "name": "mRNA metabolic process",
+        "ia": 1.4891773087789035,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0032774": {
+        "name": "RNA biosynthetic process",
+        "ia": 0.0011555427457089903,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0034654": {
+        "name": "nucleobase-containing compound biosynthetic process",
+        "ia": 0.15119689334533937,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0043170": {
+        "name": "macromolecule metabolic process",
+        "ia": 0.837291466471471,
+        "methods": [
+          "OntoGAR",
+          "DPFunc"
+        ]
+      },
+      "GO:0044238": {
+        "name": "primary metabolic process",
+        "ia": 0.3360311584292163,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0045292": {
+        "name": "mRNA cis splicing, via spliceosome",
+        "ia": 2.6861413350885237,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0090304": {
+        "name": "nucleic acid metabolic process",
+        "ia": 0.021351941416423936,
+        "methods": [
+          "OntoGAR"
+        ]
+      },
+      "GO:0141187": {
+        "name": "nucleic acid biosynthetic process",
+        "ia": 0.001782205342009479,
+        "methods": [
+          "OntoGAR"
+        ]
+      }
+    },
+    "edges": [
+      [
+        "GO:0000375",
+        "GO:0008380",
+        "is_a"
+      ],
+      [
+        "GO:0000377",
+        "GO:0000375",
+        "is_a"
+      ],
+      [
+        "GO:0000398",
+        "GO:0000377",
+        "is_a"
+      ],
+      [
+        "GO:0000398",
+        "GO:0006397",
+        "is_a"
+      ],
+      [
+        "GO:0006139",
+        "GO:0044238",
+        "is_a"
+      ],
+      [
+        "GO:0006396",
+        "GO:0010467",
+        "part_of"
+      ],
+      [
+        "GO:0006396",
+        "GO:0032774",
+        "part_of"
+      ],
+      [
+        "GO:0006396",
+        "GO:0044238",
+        "is_a"
+      ],
+      [
+        "GO:0006397",
+        "GO:0006396",
+        "is_a"
+      ],
+      [
+        "GO:0006397",
+        "GO:0016071",
+        "is_a"
+      ],
+      [
+        "GO:0008152",
+        "GO:0009987",
+        "is_a"
+      ],
+      [
+        "GO:0008380",
+        "GO:0006396",
+        "is_a"
+      ],
+      [
+        "GO:0009058",
+        "GO:0008152",
+        "is_a"
+      ],
+      [
+        "GO:0009059",
+        "GO:0009058",
+        "is_a"
+      ],
+      [
+        "GO:0009059",
+        "GO:0043170",
+        "is_a"
+      ],
+      [
+        "GO:0009987",
+        "GO:0008150",
+        "is_a"
+      ],
+      [
+        "GO:0010467",
+        "GO:0009059",
+        "is_a"
+      ],
+      [
+        "GO:0016070",
+        "GO:0090304",
+        "is_a"
+      ],
+      [
+        "GO:0016071",
+        "GO:0016070",
+        "is_a"
+      ],
+      [
+        "GO:0032774",
+        "GO:0016070",
+        "is_a"
+      ],
+      [
+        "GO:0032774",
+        "GO:0141187",
+        "is_a"
+      ],
+      [
+        "GO:0034654",
+        "GO:0006139",
+        "is_a"
+      ],
+      [
+        "GO:0034654",
+        "GO:0009058",
+        "is_a"
+      ],
+      [
+        "GO:0043170",
+        "GO:0008152",
+        "is_a"
+      ],
+      [
+        "GO:0044238",
+        "GO:0008152",
+        "is_a"
+      ],
+      [
+        "GO:0045292",
+        "GO:0000398",
+        "is_a"
+      ],
+      [
+        "GO:0090304",
+        "GO:0006139",
+        "is_a"
+      ],
+      [
+        "GO:0090304",
+        "GO:0043170",
+        "is_a"
+      ],
+      [
+        "GO:0141187",
+        "GO:0009059",
+        "is_a"
+      ],
+      [
+        "GO:0141187",
+        "GO:0034654",
+        "is_a"
+      ],
+      [
+        "GO:0141187",
+        "GO:0090304",
+        "is_a"
+      ]
+    ]
+  },
+  {
+    "protein_id": "P18929",
+    "aspect": "BP",
+    "gene": "mt:ND1",
+    "nodes": {
+      "GO:0006091": {
+        "name": "generation of precursor metabolites and energy",
+        "ia": 4.473442056257583,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0006119": {
+        "name": "oxidative phosphorylation",
+        "ia": 1.657676684361567,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0006120": {
+        "name": "mitochondrial electron transport, NADH to ubiquinone",
+        "ia": 1.0619277491432018,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0008150": {
+        "name": "biological_process",
+        "ia": 0.0,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0008152": {
+        "name": "metabolic process",
+        "ia": 1.0303933048695206,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0009060": {
+        "name": "aerobic respiration",
+        "ia": 0.3287585880566303,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0009987": {
+        "name": "cellular process",
+        "ia": 0.4601872714107929,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0015980": {
+        "name": "energy derivation by oxidation of organic compounds",
+        "ia": 0.3892640988012064,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0019646": {
+        "name": "aerobic electron transport chain",
+        "ia": 0.11464256594112268,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0022900": {
+        "name": "electron transport chain",
+        "ia": 2.110053545464914,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0022904": {
+        "name": "respiratory electron transport chain",
+        "ia": 0.019991475187466114,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0042773": {
+        "name": "ATP synthesis coupled electron transport",
+        "ia": 0.14755718841385784,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0042775": {
+        "name": "mitochondrial ATP synthesis coupled electron transport",
+        "ia": 0.022367813028454427,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0045333": {
+        "name": "cellular respiration",
+        "ia": 0.35236664103356136,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      }
+    },
+    "edges": [
+      [
+        "GO:0006091",
+        "GO:0008152",
+        "is_a"
+      ],
+      [
+        "GO:0006119",
+        "GO:0009060",
+        "is_a"
+      ],
+      [
+        "GO:0006120",
+        "GO:0019646",
+        "is_a"
+      ],
+      [
+        "GO:0006120",
+        "GO:0042775",
+        "part_of"
+      ],
+      [
+        "GO:0008152",
+        "GO:0009987",
+        "is_a"
+      ],
+      [
+        "GO:0009060",
+        "GO:0045333",
+        "is_a"
+      ],
+      [
+        "GO:0009987",
+        "GO:0008150",
+        "is_a"
+      ],
+      [
+        "GO:0015980",
+        "GO:0006091",
+        "is_a"
+      ],
+      [
+        "GO:0019646",
+        "GO:0006119",
+        "part_of"
+      ],
+      [
+        "GO:0019646",
+        "GO:0009060",
+        "is_a"
+      ],
+      [
+        "GO:0019646",
+        "GO:0022904",
+        "is_a"
+      ],
+      [
+        "GO:0022900",
+        "GO:0006091",
+        "is_a"
+      ],
+      [
+        "GO:0022904",
+        "GO:0022900",
+        "is_a"
+      ],
+      [
+        "GO:0022904",
+        "GO:0045333",
+        "part_of"
+      ],
+      [
+        "GO:0042773",
+        "GO:0006119",
+        "part_of"
+      ],
+      [
+        "GO:0042773",
+        "GO:0022904",
+        "is_a"
+      ],
+      [
+        "GO:0042775",
+        "GO:0042773",
+        "is_a"
+      ],
+      [
+        "GO:0045333",
+        "GO:0015980",
+        "is_a"
+      ]
+    ]
+  },
+  {
+    "protein_id": "Q29441",
+    "aspect": "BP",
+    "gene": "CNGA3",
+    "nodes": {
+      "GO:0006810": {
+        "name": "transport",
+        "ia": 0.08196328459925542,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0006811": {
+        "name": "monoatomic ion transport",
+        "ia": 2.3068472665202697,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0006812": {
+        "name": "monoatomic cation transport",
+        "ia": 0.2122325551162262,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0006813": {
+        "name": "potassium ion transport",
+        "ia": 1.9825829469225906,
+        "methods": [
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0006814": {
+        "name": "sodium ion transport",
+        "ia": 2.573327800237753,
+        "methods": [
+          "OntoGAR",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0006816": {
+        "name": "calcium ion transport",
+        "ia": 1.5733278002377529,
+        "methods": [
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0008150": {
+        "name": "biological_process",
+        "ia": 0.0,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0030001": {
+        "name": "metal ion transport",
+        "ia": 0.20645087746742632,
+        "methods": [
+          "OntoGAR",
+          "DPFunc",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0051179": {
+        "name": "localization",
+        "ia": 2.657782522753541,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0051234": {
+        "name": "establishment of localization",
+        "ia": 0.2403768659159453,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      }
+    },
+    "edges": [
+      [
+        "GO:0006810",
+        "GO:0051234",
+        "is_a"
+      ],
+      [
+        "GO:0006811",
+        "GO:0006810",
+        "is_a"
+      ],
+      [
+        "GO:0006812",
+        "GO:0006811",
+        "is_a"
+      ],
+      [
+        "GO:0006813",
+        "GO:0030001",
+        "is_a"
+      ],
+      [
+        "GO:0006814",
+        "GO:0030001",
+        "is_a"
+      ],
+      [
+        "GO:0006816",
+        "GO:0030001",
+        "is_a"
+      ],
+      [
+        "GO:0030001",
+        "GO:0006812",
+        "is_a"
+      ],
+      [
+        "GO:0051179",
+        "GO:0008150",
+        "is_a"
+      ],
+      [
+        "GO:0051234",
+        "GO:0051179",
+        "is_a"
+      ]
+    ]
+  },
+  {
+    "protein_id": "Q6ZPD9",
+    "aspect": "MF",
+    "gene": "DPY19L3",
+    "nodes": {
+      "GO:0000030": {
+        "name": "mannosyltransferase activity",
+        "ia": 2.9076246048031305,
+        "methods": [
+          "OntoGAR",
+          "BLAST"
+        ]
+      },
+      "GO:0003674": {
+        "name": "molecular_function",
+        "ia": 0.0,
+        "methods": [
+          "OntoGAR",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0003824": {
+        "name": "catalytic activity",
+        "ia": 1.5338789178498935,
+        "methods": [
+          "OntoGAR",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005488": {
+        "name": "binding",
+        "ia": 0.4577138609057153,
+        "methods": [
+          "OntoGAR",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005515": {
+        "name": "protein binding",
+        "ia": 0.23424698500255747,
+        "methods": [
+          "OntoGAR",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0016740": {
+        "name": "transferase activity",
+        "ia": 1.3861005826338557,
+        "methods": [
+          "OntoGAR",
+          "BLAST",
+          "DPFunc",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0016757": {
+        "name": "glycosyltransferase activity",
+        "ia": 2.8143398816953376,
+        "methods": [
+          "OntoGAR",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0016758": {
+        "name": "hexosyltransferase activity",
+        "ia": 0.46196441723441606,
+        "methods": [
+          "OntoGAR",
+          "BLAST",
+          "InterLabelGO+"
+        ]
+      }
+    },
+    "edges": [
+      [
+        "GO:0000030",
+        "GO:0016758",
+        "is_a"
+      ],
+      [
+        "GO:0003824",
+        "GO:0003674",
+        "is_a"
+      ],
+      [
+        "GO:0005488",
+        "GO:0003674",
+        "is_a"
+      ],
+      [
+        "GO:0005515",
+        "GO:0005488",
+        "is_a"
+      ],
+      [
+        "GO:0016740",
+        "GO:0003824",
+        "is_a"
+      ],
+      [
+        "GO:0016757",
+        "GO:0016740",
+        "is_a"
+      ],
+      [
+        "GO:0016758",
+        "GO:0016757",
+        "is_a"
+      ]
+    ]
+  },
+  {
+    "protein_id": "Q9Y617",
+    "aspect": "MF",
+    "gene": "PSAT1",
+    "nodes": {
+      "GO:0003674": {
+        "name": "molecular_function",
+        "ia": 0.0,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0003824": {
+        "name": "catalytic activity",
+        "ia": 1.5338789178498935,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0004648": {
+        "name": "O-phospho-L-serine:2-oxoglutarate transaminase activity",
+        "ia": 5.270528942380718,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus"
+        ]
+      },
+      "GO:0005488": {
+        "name": "binding",
+        "ia": 0.4577138609057153,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus"
+        ]
+      },
+      "GO:0005515": {
+        "name": "protein binding",
+        "ia": 0.23424698500255747,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DeepGOSE",
+          "DeepGOPlus"
+        ]
+      },
+      "GO:0008483": {
+        "name": "transaminase activity",
+        "ia": 0.11490209481280227,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0016740": {
+        "name": "transferase activity",
+        "ia": 1.3861005826338557,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0016769": {
+        "name": "transferase activity, transferring nitrogenous groups",
+        "ia": 5.509992773189452,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0042802": {
+        "name": "identical protein binding",
+        "ia": 2.9620586048464577,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DeepGOSE",
+          "DeepGOPlus"
+        ]
+      }
+    },
+    "edges": [
+      [
+        "GO:0003824",
+        "GO:0003674",
+        "is_a"
+      ],
+      [
+        "GO:0004648",
+        "GO:0008483",
+        "is_a"
+      ],
+      [
+        "GO:0005488",
+        "GO:0003674",
+        "is_a"
+      ],
+      [
+        "GO:0005515",
+        "GO:0005488",
+        "is_a"
+      ],
+      [
+        "GO:0008483",
+        "GO:0016769",
+        "is_a"
+      ],
+      [
+        "GO:0016740",
+        "GO:0003824",
+        "is_a"
+      ],
+      [
+        "GO:0016769",
+        "GO:0016740",
+        "is_a"
+      ],
+      [
+        "GO:0042802",
+        "GO:0005515",
+        "is_a"
+      ]
+    ]
+  },
+  {
+    "protein_id": "Q503K9",
+    "aspect": "MF",
+    "gene": "s100z",
+    "nodes": {
+      "GO:0003674": {
+        "name": "molecular_function",
+        "ia": 0.0,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005488": {
+        "name": "binding",
+        "ia": 0.4577138609057153,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005509": {
+        "name": "calcium ion binding",
+        "ia": 2.015801856122893,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0036094": {
+        "name": "small molecule binding",
+        "ia": 3.0916056916332804,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0043167": {
+        "name": "ion binding",
+        "ia": 0.18473347774403498,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0043169": {
+        "name": "cation binding",
+        "ia": 0.855419869412636,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0046872": {
+        "name": "metal ion binding",
+        "ia": 0.12054566192345254,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      }
+    },
+    "edges": [
+      [
+        "GO:0005488",
+        "GO:0003674",
+        "is_a"
+      ],
+      [
+        "GO:0005509",
+        "GO:0046872",
+        "is_a"
+      ],
+      [
+        "GO:0036094",
+        "GO:0005488",
+        "is_a"
+      ],
+      [
+        "GO:0043167",
+        "GO:0036094",
+        "is_a"
+      ],
+      [
+        "GO:0043169",
+        "GO:0043167",
+        "is_a"
+      ],
+      [
+        "GO:0046872",
+        "GO:0043169",
+        "is_a"
+      ]
+    ]
+  },
+  {
+    "protein_id": "Q9P3W1",
+    "aspect": "CC",
+    "gene": "tfa1",
+    "nodes": {
+      "GO:0000428": {
+        "name": "DNA-directed RNA polymerase complex",
+        "ia": 0.03266618892032209,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005575": {
+        "name": "cellular_component",
+        "ia": 0.0,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005622": {
+        "name": "intracellular anatomical structure",
+        "ia": 0.3713662159026878,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005634": {
+        "name": "nucleus",
+        "ia": 0.87911785553635,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005654": {
+        "name": "nucleoplasm",
+        "ia": 0.37574752664236427,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005667": {
+        "name": "transcription regulator complex",
+        "ia": 3.801528740509745,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005673": {
+        "name": "transcription factor TFIIE complex",
+        "ia": 3.606657571820475,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST"
+        ]
+      },
+      "GO:0016591": {
+        "name": "RNA polymerase II, holoenzyme",
+        "ia": 0.1441012259843589,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0030880": {
+        "name": "RNA polymerase complex",
+        "ia": 0.5288573988360058,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0031974": {
+        "name": "membrane-enclosed lumen",
+        "ia": 2.4880800487764865,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0031981": {
+        "name": "nuclear lumen",
+        "ia": 0.02728695771096732,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0032991": {
+        "name": "protein-containing complex",
+        "ia": 2.3677003489800024,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0043226": {
+        "name": "organelle",
+        "ia": 0.586493972576733,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0043227": {
+        "name": "membrane-bounded organelle",
+        "ia": 0.13219635695385484,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0043229": {
+        "name": "intracellular organelle",
+        "ia": 0.01766851825466406,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0043231": {
+        "name": "intracellular membrane-bounded organelle",
+        "ia": 0.0365794877510388,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0043233": {
+        "name": "organelle lumen",
+        "ia": 0.0003972724907077671,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0055029": {
+        "name": "nuclear DNA-directed RNA polymerase complex",
+        "ia": 0.18989970120357846,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0061695": {
+        "name": "transferase complex, transferring phosphorus-containing groups",
+        "ia": 1.389907377930469,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0070013": {
+        "name": "intracellular organelle lumen",
+        "ia": 0.00019871832550548863,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0090575": {
+        "name": "RNA polymerase II transcription regulator complex",
+        "ia": 0.40593970753295433,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0110165": {
+        "name": "cellular anatomical structure",
+        "ia": 0.024128391740088413,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0140513": {
+        "name": "nuclear protein-containing complex",
+        "ia": 0.8349520328473176,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0140535": {
+        "name": "intracellular protein-containing complex",
+        "ia": 2.5233374365425942,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:1902494": {
+        "name": "catalytic complex",
+        "ia": 1.5056322863082825,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:1990234": {
+        "name": "transferase complex",
+        "ia": 1.1540731406388156,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "InterLabelGO+"
+        ]
+      }
+    },
+    "edges": [
+      [
+        "GO:0000428",
+        "GO:0030880",
+        "is_a"
+      ],
+      [
+        "GO:0005622",
+        "GO:0110165",
+        "is_a"
+      ],
+      [
+        "GO:0005634",
+        "GO:0043231",
+        "is_a"
+      ],
+      [
+        "GO:0005654",
+        "GO:0031981",
+        "part_of"
+      ],
+      [
+        "GO:0005654",
+        "GO:0110165",
+        "is_a"
+      ],
+      [
+        "GO:0005667",
+        "GO:0032991",
+        "is_a"
+      ],
+      [
+        "GO:0005673",
+        "GO:0016591",
+        "part_of"
+      ],
+      [
+        "GO:0005673",
+        "GO:0090575",
+        "is_a"
+      ],
+      [
+        "GO:0016591",
+        "GO:0055029",
+        "is_a"
+      ],
+      [
+        "GO:0030880",
+        "GO:0061695",
+        "is_a"
+      ],
+      [
+        "GO:0030880",
+        "GO:0140535",
+        "is_a"
+      ],
+      [
+        "GO:0031974",
+        "GO:0110165",
+        "is_a"
+      ],
+      [
+        "GO:0031981",
+        "GO:0005634",
+        "part_of"
+      ],
+      [
+        "GO:0031981",
+        "GO:0070013",
+        "is_a"
+      ],
+      [
+        "GO:0032991",
+        "GO:0005575",
+        "is_a"
+      ],
+      [
+        "GO:0043226",
+        "GO:0110165",
+        "is_a"
+      ],
+      [
+        "GO:0043227",
+        "GO:0043226",
+        "is_a"
+      ],
+      [
+        "GO:0043229",
+        "GO:0005622",
+        "part_of"
+      ],
+      [
+        "GO:0043229",
+        "GO:0043226",
+        "is_a"
+      ],
+      [
+        "GO:0043231",
+        "GO:0043227",
+        "is_a"
+      ],
+      [
+        "GO:0043231",
+        "GO:0043229",
+        "is_a"
+      ],
+      [
+        "GO:0043233",
+        "GO:0031974",
+        "is_a"
+      ],
+      [
+        "GO:0043233",
+        "GO:0043226",
+        "part_of"
+      ],
+      [
+        "GO:0055029",
+        "GO:0000428",
+        "is_a"
+      ],
+      [
+        "GO:0055029",
+        "GO:0005654",
+        "part_of"
+      ],
+      [
+        "GO:0055029",
+        "GO:0140513",
+        "is_a"
+      ],
+      [
+        "GO:0061695",
+        "GO:1990234",
+        "is_a"
+      ],
+      [
+        "GO:0070013",
+        "GO:0043229",
+        "part_of"
+      ],
+      [
+        "GO:0070013",
+        "GO:0043233",
+        "is_a"
+      ],
+      [
+        "GO:0090575",
+        "GO:0005667",
+        "is_a"
+      ],
+      [
+        "GO:0090575",
+        "GO:0140513",
+        "is_a"
+      ],
+      [
+        "GO:0110165",
+        "GO:0005575",
+        "is_a"
+      ],
+      [
+        "GO:0140513",
+        "GO:0005634",
+        "part_of"
+      ],
+      [
+        "GO:0140513",
+        "GO:0032991",
+        "is_a"
+      ],
+      [
+        "GO:0140535",
+        "GO:0032991",
+        "is_a"
+      ],
+      [
+        "GO:1902494",
+        "GO:0032991",
+        "is_a"
+      ],
+      [
+        "GO:1990234",
+        "GO:1902494",
+        "is_a"
+      ]
+    ]
+  },
+  {
+    "protein_id": "Q9VUU5",
+    "aspect": "CC",
+    "gene": "dbo",
+    "nodes": {
+      "GO:0000151": {
+        "name": "ubiquitin ligase complex",
+        "ia": 1.368087084352274,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005575": {
+        "name": "cellular_component",
+        "ia": 0.0,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0031461": {
+        "name": "cullin-RING ubiquitin ligase complex",
+        "ia": 0.6392736205989802,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0031463": {
+        "name": "Cul3-RING ubiquitin ligase complex",
+        "ia": 2.704134201698834,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0032991": {
+        "name": "protein-containing complex",
+        "ia": 2.3677003489800024,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0140535": {
+        "name": "intracellular protein-containing complex",
+        "ia": 2.5233374365425942,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:1902494": {
+        "name": "catalytic complex",
+        "ia": 1.5056322863082825,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:1990234": {
+        "name": "transferase complex",
+        "ia": 1.1540731406388156,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "InterLabelGO+"
+        ]
+      }
+    },
+    "edges": [
+      [
+        "GO:0000151",
+        "GO:0140535",
+        "is_a"
+      ],
+      [
+        "GO:0000151",
+        "GO:1990234",
+        "is_a"
+      ],
+      [
+        "GO:0031461",
+        "GO:0000151",
+        "is_a"
+      ],
+      [
+        "GO:0031463",
+        "GO:0031461",
+        "is_a"
+      ],
+      [
+        "GO:0032991",
+        "GO:0005575",
+        "is_a"
+      ],
+      [
+        "GO:0140535",
+        "GO:0032991",
+        "is_a"
+      ],
+      [
+        "GO:1902494",
+        "GO:0032991",
+        "is_a"
+      ],
+      [
+        "GO:1990234",
+        "GO:1902494",
+        "is_a"
+      ]
+    ]
+  },
+  {
+    "protein_id": "A0A1L8GXM0",
+    "aspect": "CC",
+    "gene": "rad50.L",
+    "nodes": {
+      "GO:0005575": {
+        "name": "cellular_component",
+        "ia": 0.0,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005622": {
+        "name": "intracellular anatomical structure",
+        "ia": 0.3713662159026878,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0005634": {
+        "name": "nucleus",
+        "ia": 0.87911785553635,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0030870": {
+        "name": "Mre11 complex",
+        "ia": 7.528035432636321,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0032991": {
+        "name": "protein-containing complex",
+        "ia": 2.3677003489800024,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0043226": {
+        "name": "organelle",
+        "ia": 0.586493972576733,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0043227": {
+        "name": "membrane-bounded organelle",
+        "ia": 0.13219635695385484,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0043229": {
+        "name": "intracellular organelle",
+        "ia": 0.01766851825466406,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0043231": {
+        "name": "intracellular membrane-bounded organelle",
+        "ia": 0.0365794877510388,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0110165": {
+        "name": "cellular anatomical structure",
+        "ia": 0.024128391740088413,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "DeepGOPlus",
+          "InterLabelGO+"
+        ]
+      },
+      "GO:0140513": {
+        "name": "nuclear protein-containing complex",
+        "ia": 0.8349520328473176,
+        "methods": [
+          "OntoGAR",
+          "DIAMOND",
+          "BLAST",
+          "DPFunc",
+          "DeepGOSE",
+          "InterLabelGO+"
+        ]
+      }
+    },
+    "edges": [
+      [
+        "GO:0005622",
+        "GO:0110165",
+        "is_a"
+      ],
+      [
+        "GO:0005634",
+        "GO:0043231",
+        "is_a"
+      ],
+      [
+        "GO:0030870",
+        "GO:0140513",
+        "is_a"
+      ],
+      [
+        "GO:0032991",
+        "GO:0005575",
+        "is_a"
+      ],
+      [
+        "GO:0043226",
+        "GO:0110165",
+        "is_a"
+      ],
+      [
+        "GO:0043227",
+        "GO:0043226",
+        "is_a"
+      ],
+      [
+        "GO:0043229",
+        "GO:0005622",
+        "part_of"
+      ],
+      [
+        "GO:0043229",
+        "GO:0043226",
+        "is_a"
+      ],
+      [
+        "GO:0043231",
+        "GO:0043227",
+        "is_a"
+      ],
+      [
+        "GO:0043231",
+        "GO:0043229",
+        "is_a"
+      ],
+      [
+        "GO:0110165",
+        "GO:0005575",
+        "is_a"
+      ],
+      [
+        "GO:0140513",
+        "GO:0005634",
+        "part_of"
+      ],
+      [
+        "GO:0140513",
+        "GO:0032991",
+        "is_a"
+      ]
+    ]
+  }
+]

@@ -1,0 +1,44 @@
+from dataclasses import dataclass
+
+@dataclass
+class OntoGARConfig:
+    block_size: int = None
+    vocab_size: int = None
+    n_layer: int = None
+    n_head: int = None
+    n_embd: int = None
+    dropout: float = None
+    bias: bool = None
+    pad_token_id: int = 0
+    mf_start_token_id: int = None
+    mf_end_token_id: int = None
+    bp_start_token_id: int = None
+    bp_end_token_id: int = None
+    cc_start_token_id: int = None
+    cc_end_token_id: int = None
+    protein_embedding_dim: int = None
+    embed_model_path: str = None
+    organism_vocab_size: int = None
+    protein_layer_index: int = -1
+    use_level_encoding: bool = False
+    max_go_levels: int = 16
+    lvl_dropout: float = 0.1
+    lvl_token_id: int = None
+    use_gated_attention: bool = True
+    use_ia_bias: bool = True
+    graph_reasoning_dim: int = 384
+    graph_reasoning_state_dim: int = None
+    use_pcrr_context_gate: bool = True
+    fusion_gate_mode: str = 'dynamic'
+    fusion_scale_mode: str = 'shared'
+    protein_aggregation: str = 'fft_peak'
+    retrieval_hard_negative_k: int = None
+    graph_reasoning_top_k: int = 32
+    graph_reasoning_num_layers: int = 2
+    ontology_resources_path: str = None
+    graph_message_passing: bool = True
+    relation_conditioning: bool = True
+    node_conditioning: bool = True
+    freeze_esm: bool = True
+    esm_num_unfrozen_layers: int = 0
+    esm_learning_rate: float = 1e-05

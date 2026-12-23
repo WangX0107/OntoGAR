@@ -1,0 +1,44 @@
+# OntoGAR Architecture and Inference Configuration
+# Aligned with Methods §2.1–2.4 and Supplementary Tables S2–S3 (inference-only).
+
+model:
+  # Dual-stream OGAD decoder
+  n_layer: 8
+  n_head: 8
+  n_embd: 768
+  block_size: 2048
+  bias: true
+  dropout: 0.1
+  use_gated_attention: true
+  use_ia_bias: true
+
+  # Protein encoding (ESM-2 650M, layer 30, frozen during inference)
+  protein_embedding_dim: 1280
+  embed_model_path: facebook/esm2_t33_650M_UR50D
+  protein_layer_index: 30
+  freeze_esm: true
+
+  # Hierarchical depth-group encoding
+  use_level_encoding: true
+  max_go_levels: 16
+  lvl_dropout: 0.2
+
+  # PCRR (Protein-Conditioned Retrieval and Refinement)
+  protein_aggregation: fft_peak
+  graph_reasoning_dim: 384
+  graph_reasoning_state_dim: null
+  graph_reasoning_num_layers: 2
+  graph_reasoning_top_k: 32
+  graph_message_passing: true
+  relation_conditioning: true
+  node_conditioning: true
+  use_pcrr_context_gate: true
+  fusion_gate_mode: dynamic
+  fusion_scale_mode: shared
+
+inference:
+  beam_size: 5
+  max_new_tokens: 300
+  length_penalty: 0.3
+  temperature: 0.1
+  fusion_config: configs/fusion.json

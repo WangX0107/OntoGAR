@@ -1,0 +1,99 @@
+text	size	font
+w/o PCRR	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+OntoGAR	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+$F_w$	18.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.580	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.600	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.620	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.640	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.660	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+MF	19.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+w/o PCRR	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+OntoGAR	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.495	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.510	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.525	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.540	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.555	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+BP	19.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+w/o PCRR	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+OntoGAR	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.645	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.660	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.675	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.690	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.705	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.720	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+CC	19.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+GO depth (MF)	18.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+3	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+6	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+9	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+12	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+$wS_{\min}$	18.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+-0.60	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.00	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.60	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+1.20	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+1.80	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+2.40	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+GO depth (BP)	18.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+4	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+8	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+12	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+-2.00	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.00	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+2.00	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+4.00	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+6.00	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+GO depth (CC)	18.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+3	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+6	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+9	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+-1.50	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0.00	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+1.50	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+3.00	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+4.50	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+GO:0005575	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+cellular component	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+GO:0005622	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+"intracellular
+anatomical structure"	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+GO:0005737	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+cytoplasm	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+GO:0005777	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+peroxisome	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+GO:0005783	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+"endoplasmic
+reticulum"	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+GO:0012505	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+"endomembrane
+system"	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+GO:0042579	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+microbody	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+GO:0110165	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+"cellular anatomical
+structure"	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+PCRR correction (%)	18.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+−100	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+−50	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+0	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+50	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+100	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+Ontology	18.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+MF	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+BP	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+CC	16.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+a	26.0	/usr/share/fonts/truetype/msttcorefonts/Arial_Bold.ttf
+b	26.0	/usr/share/fonts/truetype/msttcorefonts/Arial_Bold.ttf
+c	26.0	/usr/share/fonts/truetype/msttcorefonts/Arial_Bold.ttf
+d	26.0	/usr/share/fonts/truetype/msttcorefonts/Arial_Bold.ttf
+w/o PCRR	19.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+OntoGAR	19.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+PCRR loss	19.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+Neutral	19.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf
+PCRR gain	19.0	/usr/share/fonts/truetype/msttcorefonts/Arial.ttf

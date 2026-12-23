@@ -1,0 +1,87 @@
+{
+  "case_sha256": "5595bb71a2813c47249b0423306977762e8ba50be7e89ca29306d86f80a57eec",
+  "scores_sha256": "faa1f6ac8068bcbbb08e10fd675cbbbfa7717ac4059ddf038676b51bf0a09034",
+  "figure_inches": [
+    12.0,
+    7.6
+  ],
+  "dpi": 300,
+  "magnifier_projection_audit": [
+    {
+      "panel": "P25228",
+      "magnification": 5.538716346153846,
+      "projection_error_pixels": 1.1368683772161603e-12,
+      "source_center_pixels": [
+        244.6885427676042,
+        411.7881304959536
+      ],
+      "source_width_pixels": 40.19740064042192,
+      "source_height_pixels": 40.197400640421925
+    },
+    {
+      "panel": "7lwbA   TM = 0.80",
+      "magnification": 4.479259054487179,
+      "projection_error_pixels": 1.8620016083058543e-12,
+      "source_center_pixels": [
+        625.6409577047463,
+        387.4833416573777
+      ],
+      "source_width_pixels": 49.705095707059925,
+      "source_height_pixels": 49.70509570705993
+    },
+    {
+      "panel": "1zbdA   TM = 0.79",
+      "magnification": 4.012491706730769,
+      "projection_error_pixels": 1.805617577505085e-12,
+      "source_center_pixels": [
+        1019.3507000671652,
+        375.90246649314315
+      ],
+      "source_width_pixels": 55.487217487958496,
+      "source_height_pixels": 55.48721748795851
+    }
+  ],
+  "elevation": -42.974199534378144,
+  "azimuth": 7.280875983289557,
+  "pocket_center": [
+    1.391333333333333,
+    2.279666666666667,
+    -14.407000000000002
+  ],
+  "pocket_radius": 8.0,
+  "labeled_query_positions": [
+    52,
+    50,
+    30
+  ],
+  "top_decile_query_positions": [
+    52,
+    55,
+    50,
+    57,
+    30,
+    54,
+    82,
+    91,
+    31,
+    202,
+    89,
+    53,
+    111,
+    56,
+    90,
+    85,
+    51,
+    39,
+    83,
+    45,
+    36,
+    209
+  ],
+  "geometry_sources": [
+    "sequence-verified AlphaFold query",
+    "original BioLiP receptor",
+    "original BioLiP receptor"
+  ],
+  "embedded_source": true
+}

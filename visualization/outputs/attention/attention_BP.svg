@@ -1,0 +1,236 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="632.468199pt" height="574.114056pt" viewBox="0 0 632.468199 574.114056" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-23T15:30:11.791442</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 574.114056 
+L 632.468199 574.114056 
+L 632.468199 0 
+L 0 0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 212.767656 361.3464 
+L 562.594056 361.3464 
+L 562.594056 11.52 
+L 212.767656 11.52 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#p9e71c76ab5)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAAcAAAAHCAYAAADEUlfTAAAAh0lEQVR4nGM8f+flf0k+VgZsgImXk4Vhzv4H2CU3nHzCoC0rwLDyxFNMyW8//zJsPvOEQUGUm2HNqWeokt9//2VgZ2Fm0JDhY/Axlmb4fe4CQvLNp58M5++/Z/j5+x/DzgvPGW6JqzC8/PwbIiktxMkgxs/OsOb4I4a7L78wfPgGkdhx6RUDAMV5MyKiHzIqAAAAAElFTkSuQmCC" id="image16165be60b" width="7" height="7" transform="matrix(49.9752 0 0 49.9752 212.767656 11.52)" style="image-rendering:crisp-edges;image-rendering:pixelated"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(233.478498 471.731556) rotate(-90)">3  GO:0009987</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(249.804182 472.549525) rotate(-90)">cellular process</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(283.453698 480.069447) rotate(-90)">5  GO:0008152</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(299.779382 489.225306) rotate(-90)">metabolic process</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(333.428752 487.576478) rotate(-90)">7  GO:0009058</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(349.754436 504.239369) rotate(-90)">biosynthetic process</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(383.404098 507.585072) rotate(-90)">8  GO:0009820</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(399.729782 544.256556) rotate(-90)">alkaloid metabolic process</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(433.379152 516.753822) rotate(-90)">9  GO:0019748</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(449.704836 562.594056) rotate(-90)">secondary metabolic process</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(483.354352 518.706166) rotate(-90)">11  GO:0009821</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(499.680036 559.270619) rotate(-90)">alkaloid biosynthetic process</text>
+     </g>
+    </g>
+    <g id="xtick_7">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(525.166564 495.085853) rotate(-90)">12  GO:0044550</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(541.492247 510.916713) rotate(-90)">secondary metabolite</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(557.818224 507.578041) rotate(-90)">biosynthetic process</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(103.200469 34.371345)">3  GO:0009987</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(101.564531 50.697029)">cellular process</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(103.200469 84.346545)">5  GO:0008152</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(84.88875 100.672229)">metabolic process</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(103.200469 134.321745)">7  GO:0009058</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(69.874688 150.647429)">biosynthetic process</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(103.200469 184.296945)">8  GO:0009820</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(29.8575 200.622629)">alkaloid metabolic process</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(103.200469 234.272145)">9  GO:0019748</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(11.52 250.597829)">secondary metabolic process</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_13"/>
+     <g id="text_13">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(95.972344 284.247345)">11  GO:0009821</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(14.843438 300.573029)">alkaloid biosynthetic process</text>
+     </g>
+    </g>
+    <g id="ytick_7">
+     <g id="line2d_14"/>
+     <g id="text_14">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(94.859063 326.059557)">12  GO:0044550</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(63.197344 342.38524)">secondary metabolite</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(69.874688 358.711217)">biosynthetic process</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 582.988956 329.1975 
+L 597.265386 329.1975 
+L 597.265386 43.6689 
+L 582.988956 43.6689 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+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" id="image92bc70d999" transform="scale(1 -1) translate(0 -285.531429)" x="582.994286" y="-43.405714" width="14.194286" height="285.531429"/>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_8">
+     <g id="line2d_15">
+      <defs>
+       <path id="m576f77776a" d="M 0 0 
+L 3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#m576f77776a" x="597.265386" y="329.1975" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="604.265386" y="334.657705" transform="rotate(-0 604.265386 334.657705)">0</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#m576f77776a" x="597.265386" y="279.809754" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="604.265386" y="285.269959" transform="rotate(-0 604.265386 285.269959)">5</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#m576f77776a" x="597.265386" y="230.422008" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="604.265386" y="235.882213" transform="rotate(-0 604.265386 235.882213)">10</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#m576f77776a" x="597.265386" y="181.034262" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="604.265386" y="186.494467" transform="rotate(-0 604.265386 186.494467)">15</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_19">
+      <g>
+       <use xlink:href="#m576f77776a" x="597.265386" y="131.646516" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_19">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="604.265386" y="137.106721" transform="rotate(-0 604.265386 137.106721)">20</text>
+     </g>
+    </g>
+    <g id="ytick_13">
+     <g id="line2d_20">
+      <g>
+       <use xlink:href="#m576f77776a" x="597.265386" y="82.25877" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_20">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="604.265386" y="87.718975" transform="rotate(-0 604.265386 87.718975)">25</text>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="p9e71c76ab5">
+   <rect x="212.767656" y="11.52" width="349.8264" height="349.8264"/>
+  </clipPath>
+ </defs>
+</svg>

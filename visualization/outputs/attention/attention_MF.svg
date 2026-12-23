@@ -1,0 +1,224 @@
+<?xml version="1.0" encoding="utf-8" standalone="no"?>
+<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN"
+  "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd">
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" width="612.577246pt" height="558.159794pt" viewBox="0 0 612.577246 558.159794" xmlns="http://www.w3.org/2000/svg" version="1.1">
+ <metadata>
+  <rdf:RDF xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:cc="http://creativecommons.org/ns#" xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#">
+   <cc:Work>
+    <dc:type rdf:resource="http://purl.org/dc/dcmitype/StillImage"/>
+    <dc:date>2026-12-23T15:30:21.053218</dc:date>
+    <dc:format>image/svg+xml</dc:format>
+    <dc:creator>
+     <cc:Agent>
+      <dc:title>Matplotlib v3.11.2, https://matplotlib.org/</dc:title>
+     </cc:Agent>
+    </dc:creator>
+   </cc:Work>
+  </rdf:RDF>
+ </metadata>
+ <defs>
+  <style type="text/css">*{stroke-linejoin: round; stroke-linecap: butt}</style>
+ </defs>
+ <g id="figure_1">
+  <g id="patch_1">
+   <path d="M 0 558.159794 
+L 612.577246 558.159794 
+L 612.577246 -0 
+L 0 -0 
+z
+" style="fill: #ffffff"/>
+  </g>
+  <g id="axes_1">
+   <g id="patch_2">
+    <path d="M 242.828594 315.3312 
+L 546.639794 315.3312 
+L 546.639794 11.52 
+L 242.828594 11.52 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <g clip-path="url(#pf7b3ccd90b)">
+    <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAAYAAAAGCAYAAADgzO9IAAAAaElEQVR4nGN8ffHK/7+SUgzogCl312uGxjXXMSXefvnJ4GYgycDOzoYqwcDAwHDm7luGhCknGHZfeY0qcfnhBwYxfg6Gk7ffMuTOvwCR+PbzL8Obzz8Zzt17x/Dj118GNhYmhvaNNxkAkKcn0hi3dnMAAAAASUVORK5CYII=" id="image833950ef89" width="6" height="6" transform="matrix(50.6352 0 0 50.6352 242.828594 11.52)" style="image-rendering:crisp-edges;image-rendering:pixelated"/>
+   </g>
+   <g id="matplotlib.axis_1">
+    <g id="xtick_1">
+     <g id="line2d_1"/>
+     <g id="text_1">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(263.869289 425.710497) rotate(-90)">3  GO:0003824</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(280.194973 426.522606) rotate(-90)">catalytic activity</text>
+     </g>
+    </g>
+    <g id="xtick_2">
+     <g id="line2d_2"/>
+     <g id="text_2">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(314.504489 436.134325) rotate(-90)">5  GO:0016740</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(330.830173 447.370262) rotate(-90)">transferase activity</text>
+     </g>
+    </g>
+    <g id="xtick_3">
+     <g id="line2d_3"/>
+     <g id="text_3">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(356.976701 476.580419) rotate(-90)">7  GO:0016741</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(373.302385 489.343309) rotate(-90)">transferase activity,</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(389.628361 528.26245) rotate(-90)">transferring one-carbon groups</text>
+     </g>
+    </g>
+    <g id="xtick_4">
+     <g id="line2d_4"/>
+     <g id="text_4">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(415.774889 458.222997) rotate(-90)">9  GO:0008168</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(432.100573 491.547606) rotate(-90)">methyltransferase activity</text>
+     </g>
+    </g>
+    <g id="xtick_5">
+     <g id="line2d_5"/>
+     <g id="text_5">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(466.405841 470.167919) rotate(-90)">11  GO:0008171</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(482.740021 508.209325) rotate(-90)">O-methyltransferase activity</text>
+     </g>
+    </g>
+    <g id="xtick_6">
+     <g id="line2d_6"/>
+     <g id="text_6">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(508.882301 489.939794) rotate(-90)">12  GO:0008757</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(525.207985 546.639794) rotate(-90)">S-adenosylmethionine-dependent</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(541.533961 519.0937) rotate(-90)">methyltransferase activity</text>
+     </g>
+    </g>
+   </g>
+   <g id="matplotlib.axis_2">
+    <g id="ytick_1">
+     <g id="line2d_7"/>
+     <g id="text_7">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(133.261406 34.701345)">3  GO:0003824</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(131.637188 51.027029)">catalytic activity</text>
+     </g>
+    </g>
+    <g id="ytick_2">
+     <g id="line2d_8"/>
+     <g id="text_8">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(133.261406 85.336545)">5  GO:0016740</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(110.789531 101.662229)">transferase activity</text>
+     </g>
+    </g>
+    <g id="ytick_3">
+     <g id="line2d_9"/>
+     <g id="text_9">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(133.261406 127.808757)">7  GO:0016741</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(107.735625 144.13444)">transferase activity,</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(29.897344 160.460417)">transferring one-carbon groups</text>
+     </g>
+    </g>
+    <g id="ytick_4">
+     <g id="line2d_10"/>
+     <g id="text_10">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(133.261406 186.606945)">9  GO:0008168</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(66.612188 202.932629)">methyltransferase activity</text>
+     </g>
+    </g>
+    <g id="ytick_5">
+     <g id="line2d_11"/>
+     <g id="text_11">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(126.033281 237.237897)">11  GO:0008171</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(49.950469 253.572077)">O-methyltransferase activity</text>
+     </g>
+    </g>
+    <g id="ytick_6">
+     <g id="line2d_12"/>
+     <g id="text_12">
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(124.92 279.714357)">12  GO:0008757</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(11.52 296.04004)">S-adenosylmethionine-dependent</text>
+      <text style="font-size: 15px; font-family: 'Arial'" transform="translate(66.612188 312.366017)">methyltransferase activity</text>
+     </g>
+    </g>
+   </g>
+  </g>
+  <g id="axes_2">
+   <g id="patch_3">
+    <path d="M 564.718994 289.98 
+L 577.374434 289.98 
+L 577.374434 36.8712 
+L 564.718994 36.8712 
+z
+" style="fill: #ffffff"/>
+   </g>
+   <image xlink:href="data:image/png;base64,
+iVBORw0KGgoAAAANSUhEUgAAAD4AAATOCAYAAACSHJVOAAAG/klEQVR4nO3d0a3jMAwAQclgI2ku1aVGK2XoY3YquMXDBZRCO/vz/Z0Fem7/A24pXDPP3rf/DVewf/HCNWz4oJ9t7l+8cA0b3uSmKVzDhs+DpqPZhXvY8NlNbpbCNZ3ONIVr2PB5zM829y9euIYN73SmKVzDhje5aQrXsOHduWkK17Dhs9F0NLtwTwOMpnANG96Hm6ZwDRvek4aawjVseJObpnANG95GhKZwTQOMpnANG96+uqZwDRvee2A0hWvY8I6lmsI1bHgbEZrCNQ0wmsI1bHgfbprCNWx4pzNN4Ro2vMlNU7iGDW8jQlO4ppVOTeEaNrwH7jSFa9jwrp40hWvY8I6lmsI1bHjHUk3hmk5nmsI1bHg/EKMpXMOGN7lpCtew4X24aQrXsOE9aagpXNMAoylcw4a3GKApXMOGt9KpKVzDhncs1RSuYcN7D4ymcA0b3rFUU7ime3VN4Ro2vKsnTeEaNrzJTVO4hg3v6klTuIYN71iqKVzTYoCmcA0b3ulMU7iGDe9eXVO4hg3v6klTuIYN71iqKVzT6UxTuIYN73SmKVzDhvfLOJrCNWx4k5umcA0b3oebpnBNPxCjKVzDhjfAaArXsOFtRGgK17DhrXRqCtew4b0jQlO4pqsnTeEaNrzTmaZwDRvevbqmcA0b3rFUU7iGDW+XVVO4pgFGU7iGDe/DTVO4hg3vPTCawjVseJObpnANG95GhKZwDRve5KYpXNO+uqZwDRve6UxTuIYN73SmKVzDhrcRoSlcw4Y3uWkK13T1pClcw4b3paGmcA0b3ulMU7iGDe9Yqilcw4Z3LNUUrukHYjSFa9jwrp40hWvY8E5nmsI1bHj36prCNWx4x1JN4Zp+IEZTuIYNb4DRFK5hw/tw0xSuYcN7D4ymcA0b3uSmKVzTYoCmcA0b3kqnpnANG97kpilcw4Z39aQpXMOGdyzVFK7pPTCawjVseKczTeEaNrx7dU3hGja8qydN4Ro2vGOppnBNpzNN4Ro2vNOZpnANG95GhKZwDRve1ZOmcA0b3rFUU7iGDe8LBU3hmk5nmsI1bHi/jKMpXMOGN7lpCtew4W1EaArXsOF9aagpXNPpTFO4hg1vMUBTuIYN73SmKVzDhje5aQrXsOHduWkK13Q60xSuYcPbetIUrmHDO51pCtew4T1pqClcw4Y3uWkK1/R/XFO4hg3vdKYpXMOGN7lpCtew4bPXuf1vuIL9ixeuYcPnvH24UQrXzDrv7X/DFexfvHANGz7n7cONUriGDZ/V6cxSuIYNb3LTFK5hw+ecJjdK4ZpZDTCWwjVseKczTeEaNrx7dU3hGjZ8TutelsI1bHiTm6ZwDRvenZumcE1fGmoK17DhbT1pCtew4U1umsI1bHjvgdEUrmHDm9w0hWvaetIUrmHDO51pCtew4Z3ONIVr2PAmN03hGja8F8trCtf0TIqmcA0b3tPEmsI1bHiTm6ZwDRs+qycNLYVr2PAmN03hmraeNIVr2PC2njSFa9jwnjTUFK5hw9uI0BSuYcO7V9cUruleXVO4hg3v/eqawjVseJObpnANG95GhKZwDRve5KYpXNPWk6ZwDRve1pOmcA0b3taTpnANG97kpilcw4Z356YpXMOGdyzVFK7pdKYpXMOGN8BoCtew4b1fXVO4hg1vctMUrmHDexhHU7imp4k1hWvY8FltPVkK17DhTW6awjVseFdPmsI1bHhfGmoK17T1pClcw4Y3wGgK17Dh3atrCtew4d2rawrXsOG95EpTuKb3wGgK17Dh3atrCtew4U1umsI1bHhXT5rCNWx4XxpqCte09aQpXMOGN8BoCtew4XN60tBSuIYNbyNCU7iGDe9Yqilc0726pnANG9771TWFa9jwJjdN4Ro2vKsnTeEaNrwvDTWFa9jwXiyvKVzTAKMpXMOG9x4YTeEaNrzJTVO4hg1v3UtTuIYNb91LU7im05mmcA0b3r26pnANG9771TWFa9jwHsbRFK5hw7tX1xSuaYDRFK5hw3u/uqZwDRve5KYpXMOGt+6lKVzDhrfupSlc09aTpnANG95igKZwDRvevbqmcA0b3r26pnANG9771TWFaxpgNIVr2PAWAzSFa9jwJjdN4Ro2vPerawrXsOGte2kK17T1pClcw4Y3wGgK17DhXT1pCtew4X1pqClcw4Z3LNUUruleXVO4hg3v/eqawjVseJObpnANG969uqZwDRveY9SawjVseC+W1xSuaYDRFK5hw7t60hSuYcP70lBTuIYNb91LU7iGDe9Yqilc0726pnANG94Aoylcw4b3kitN4Ro2vPfAaArXsOFtRGgK1zTAaArXsOFdPWkK17DhfWmoKVzDhrfupSlcw4Y3uWkK18zqgTtL4Ro2vAFGU7iGDf8DT1NRnTfEQ8YAAAAASUVORK5CYII=" id="image4ad4be6309" transform="scale(1 -1) translate(0 -253.028571)" x="564.685714" y="-36.822857" width="12.754286" height="253.028571"/>
+   <g id="matplotlib.axis_3"/>
+   <g id="matplotlib.axis_4">
+    <g id="ytick_7">
+     <g id="line2d_13">
+      <defs>
+       <path id="mc7862b0bc8" d="M 0 0 
+L 3.5 0 
+" style="stroke: #000000; stroke-width: 0.8"/>
+      </defs>
+      <g>
+       <use xlink:href="#mc7862b0bc8" x="577.374434" y="289.98" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_13">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="584.374434" y="295.440205" transform="rotate(-0 584.374434 295.440205)">0</text>
+     </g>
+    </g>
+    <g id="ytick_8">
+     <g id="line2d_14">
+      <g>
+       <use xlink:href="#mc7862b0bc8" x="577.374434" y="246.199891" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_14">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="584.374434" y="251.660096" transform="rotate(-0 584.374434 251.660096)">5</text>
+     </g>
+    </g>
+    <g id="ytick_9">
+     <g id="line2d_15">
+      <g>
+       <use xlink:href="#mc7862b0bc8" x="577.374434" y="202.419783" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_15">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="584.374434" y="207.879988" transform="rotate(-0 584.374434 207.879988)">10</text>
+     </g>
+    </g>
+    <g id="ytick_10">
+     <g id="line2d_16">
+      <g>
+       <use xlink:href="#mc7862b0bc8" x="577.374434" y="158.639674" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_16">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="584.374434" y="164.099879" transform="rotate(-0 584.374434 164.099879)">15</text>
+     </g>
+    </g>
+    <g id="ytick_11">
+     <g id="line2d_17">
+      <g>
+       <use xlink:href="#mc7862b0bc8" x="577.374434" y="114.859565" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_17">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="584.374434" y="120.31977" transform="rotate(-0 584.374434 120.31977)">20</text>
+     </g>
+    </g>
+    <g id="ytick_12">
+     <g id="line2d_18">
+      <g>
+       <use xlink:href="#mc7862b0bc8" x="577.374434" y="71.079457" style="stroke: #000000; stroke-width: 0.8"/>
+      </g>
+     </g>
+     <g id="text_18">
+      <text style="font-size: 15px; font-family: 'Arial'; text-anchor: start" x="584.374434" y="76.539662" transform="rotate(-0 584.374434 76.539662)">25</text>
+     </g>
+    </g>
+   </g>
+   <g id="LineCollection_1"/>
+  </g>
+ </g>
+ <defs>
+  <clipPath id="pf7b3ccd90b">
+   <rect x="242.828594" y="11.52" width="303.8112" height="303.8112"/>
+  </clipPath>
+ </defs>
+</svg>

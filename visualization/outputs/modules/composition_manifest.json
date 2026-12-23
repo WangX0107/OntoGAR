@@ -1,0 +1,108 @@
+{
+  "source_hashes": {
+    "/data2/wx/OntoGAR/visualization/outputs/attention/chord_all_aspects.svg": "dc8fc56efb78284aa2720508a7f41974e4a73596c6003671778b237eabc30de5",
+    "/data2/wx/OntoGAR/visualization/outputs/attention/attention_BP.svg": "4846d88816b91a0612bb70f80173bc9918872207c202cb151b247588ce0e9613",
+    "/data2/wx/OntoGAR/visualization/outputs/pcrr/pcrr_abcd.svg": "62da95837aaf0b6883111e71d6ef242b6893f3dec979cd192274769756173f99",
+    "/data2/wx/OntoGAR/visualization/outputs/pcrr/panel_bounds.json": "b898d0da5423b326a11aa9d158718ad0a9287c1efe1b3dc7e0037b2688ab5037"
+  },
+  "reference": "reference.png",
+  "reference_sha256": null,
+  "mapping": {
+    "a": "chord_all_aspects",
+    "b": "attention_BP",
+    "c": "PCRR original a",
+    "d": "PCRR original c"
+  },
+  "source_scope": "supplied case-level attention export, not a whole-test aggregate",
+  "typography": {
+    "family": "Arial",
+    "body_pt": 16,
+    "heading_pt": 19,
+    "panel_pt": 26
+  },
+  "renderer": "cairosvg",
+  "embedded_fonts": true,
+  "heatmap_conversion": [
+    {
+      "image_id": "image16165be60b",
+      "pixel_width": 7,
+      "pixel_height": 7,
+      "cell_n": 49,
+      "method": "exact RGBA pixels to vector rectangles; unchanged transform"
+    }
+  ],
+  "jpg": {
+    "file": "ogad_pcrr_panel.jpg",
+    "quality": 95,
+    "background": "white",
+    "color_mode": "RGB",
+    "chroma_subsampling": 0,
+    "dpi": 300
+  },
+  "svg_composition": true,
+  "source_embedded_raster_n": 2,
+  "no_whole_figure_rasterization": true,
+  "no_reanalysis": true,
+  "geometry": [
+    {
+      "scale": 1.0114742501905762,
+      "source_box": [
+        0.0,
+        0.0,
+        996.565162,
+        565.967494
+      ],
+      "target_box": [
+        45.0,
+        65.7,
+        1008.0000000000001,
+        584.0
+      ]
+    },
+    {
+      "scale": 1.067247335229261,
+      "source_box": [
+        0.0,
+        0.0,
+        632.468199,
+        574.114056
+      ],
+      "target_box": [
+        1080.0,
+        65.7,
+        675.0,
+        613.1999999999999
+      ]
+    },
+    {
+      "scale": 1.295458308505906,
+      "source_box": [
+        15.7519140625,
+        26.167480468750227,
+        666.9454310702436,
+        406.74608232080885
+      ],
+      "target_box": [
+        63.00000000000001,
+        788.4000000000001,
+        864.0,
+        605.9
+      ]
+    },
+    {
+      "scale": 1.2058335309461703,
+      "source_box": [
+        85.6,
+        492.2134146341465,
+        597.0973451327434,
+        499.99999999999994
+      ],
+      "target_box": [
+        1026.0,
+        788.4000000000001,
+        720.0,
+        605.9
+      ]
+    }
+  ]
+}

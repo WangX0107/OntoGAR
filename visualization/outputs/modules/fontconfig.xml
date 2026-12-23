@@ -1,0 +1,1 @@
+<?xml version="1.0"?><!DOCTYPE fontconfig SYSTEM "urn:fontconfig:fonts.dtd"><fontconfig><include ignore_missing="yes">/etc/fonts/fonts.conf</include><dir>/data2/wx/OntoGAR/visualization/fonts</dir><cachedir>/data2/wx/OntoGAR/visualization/outputs/modules/font_cache</cachedir></fontconfig>
