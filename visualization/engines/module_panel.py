@@ -466,7 +466,7 @@ def main():
         ]
     ):
         text(root, x, y, "(" + chr(97 + i) + ")", args.panel_size, "bold")
-    # Necessary legends, kept outside scientific glyphs, as in the reference.
+    # Legend for the GO attention panels.
     for offset, color, label in [
         (0, "#7560A9", "BP"),
         (100, "#2B83BA", "MF"),
@@ -486,25 +486,6 @@ def main():
         )
         text(root, 0.18 * W + offset + 33, 0.485 * H + 6, label, args.font_size)
     text(root, 0.77 * W, 0.485 * H, "Attention (%)", args.font_size)
-    for offset, color, label in [
-        (0, "#b1d0e2", "Retained"),
-        (215, "#e9bcc6", "Added, unsupported"),
-        (465, "#9bd0c7", "Removed, unsupported"),
-    ]:
-        x = 0.57 * W + offset
-        y = 0.979 * H
-        ET.SubElement(
-            root,
-            tag("rect"),
-            {
-                "x": str(x),
-                "y": str(y - 12),
-                "width": "16",
-                "height": "12",
-                "fill": color,
-            },
-        )
-        text(root, x + 22, y, label, args.font_size)
     caption = (
         f"Figure. GO attention patterns and PCRR evaluation. (a) All-aspect GO chord diagram from the supplied Full-model case; "
         "purple, blue and ochre denote BP, MF and CC. Colored arrows point from query to history key, with width encoding "
@@ -513,8 +494,7 @@ def main():
         "Colors show joint protein/GO-softmax attention in percent; gray cells are causally masked. "
         "(c) PCRR Fig.5 original panel (a), showing the unchanged bootstrap distributions of weighted F score "
         "(F_w) for w/o PCRR and OntoGAR in MF, BP and CC; diamonds retain the source point estimates. "
-        "(d) PCRR Fig.5 original panel (c), retaining the selected case ontology subgraph and source node styling: "
-        "blue, retained terms; pink, added unsupported terms; green with dashed outlines, removed unsupported terms. "
+        "(d) GO ontology subgraph for the selected PCRR case from Fig.5 panel (c). "
         "Panels (a,b) are case-level illustrations, whereas (c) summarizes the PCRR evaluation; no scientific values were recomputed."
     )
     (out / "caption.txt").write_text(caption + "\n", encoding="utf-8")
