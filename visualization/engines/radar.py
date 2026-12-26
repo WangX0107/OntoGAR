@@ -432,7 +432,7 @@ def plot_reference(
         ax.text(
             0.5,
             1.24,
-            "Fmax" if i < 3 else "Smin",
+            "Fmax" if i < 3 else "wSmin",
             transform=ax.transAxes,
             ha="center",
             va="bottom",
