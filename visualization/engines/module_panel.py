@@ -137,18 +137,21 @@ def namespace_ids(group, prefix):
             node.set(key, value)
 
 
-def style_fonts(group, scale, body, heading):
+def style_fonts(group, scale, body, heading, axis=18):
     for node in group.iter():
         if node.tag not in [tag("text"), tag("tspan")]:
             continue
         style = node.get("style", "")
-        match = re.search(r"font-size:\s*([\d.]+)", style)
-        original = float(match[1]) if match else 16
-        size = (
-            heading
-            if original >= 19
-            else body * (0.8 if node.tag == tag("tspan") and original < 15 else 1)
+        match = re.search(r"font-size:\s*([\d.]+)", style) or re.search(
+            r"font:\s*[^;]*?([\d.]+)px", style
         )
+        original = float(match[1]) if match else 16
+        if original >= 18.5:
+            size = heading
+        elif original >= 17.5:
+            size = axis
+        else:
+            size = body * (0.78 if node.tag == tag("tspan") and original < 15 else 1)
         style = re.sub(r"font-family:[^;]+;?", "", style)
         style = re.sub(r"font-size:[^;]+;?", "", style)
         # Source transforms scale geometry; inverse scale keeps final point sizes equal.
@@ -166,7 +169,7 @@ def place(root, group, source_box, target_box, prefix, args):
     tx = x + (w - sw * scale) / 2 - sx * scale
     ty = y + (h - sh * scale) / 2 - sy * scale
     namespace_ids(group, prefix)
-    style_fonts(group, scale, args.font_size, args.heading_size)
+    style_fonts(group, scale, args.font_size, args.heading_size, args.axis_size)
     wrapper = ET.SubElement(
         root,
         tag("g"),
@@ -346,7 +349,9 @@ def main():
     p.add_argument("--width", type=float, default=1800)
     p.add_argument("--height", type=float, default=1460)
     p.add_argument("--font-size", type=float, default=16)
+    p.add_argument("--axis-size", type=float, default=18)
     p.add_argument("--heading-size", type=float, default=19)
+    p.add_argument("--legend-size", type=float, default=19)
     p.add_argument("--panel-size", type=float, default=26)
     p.add_argument("--dpi", type=int, default=200)
     p.add_argument(
@@ -466,26 +471,45 @@ def main():
         ]
     ):
         text(root, x, y, "(" + chr(97 + i) + ")", args.panel_size, "bold")
-    # Legend for the GO attention panels.
+    # Necessary legends, kept outside scientific glyphs, as in the reference.
     for offset, color, label in [
         (0, "#7560A9", "BP"),
-        (100, "#2B83BA", "MF"),
-        (200, "#B7812C", "CC"),
+        (110, "#2B83BA", "MF"),
+        (220, "#B7812C", "CC"),
     ]:
         ET.SubElement(
             root,
             tag("line"),
             {
-                "x1": str(0.18 * W + offset),
-                "x2": str(0.18 * W + offset + 25),
+                "x1": str(0.175 * W + offset),
+                "x2": str(0.175 * W + offset + 26),
                 "y1": str(0.485 * H),
                 "y2": str(0.485 * H),
                 "stroke": color,
                 "stroke-width": "4",
             },
         )
-        text(root, 0.18 * W + offset + 33, 0.485 * H + 6, label, args.font_size)
-    text(root, 0.77 * W, 0.485 * H, "Attention (%)", args.font_size)
+        text(root, 0.175 * W + offset + 34, 0.485 * H + 7, label, args.legend_size)
+    text(root, 0.76 * W, 0.485 * H, "Attention (%)", args.axis_size)
+    for offset, color, label in [
+        (0, "#b1d0e2", "Retained"),
+        (190, "#e9bcc6", "Added, unsupported"),
+        (490, "#9bd0c7", "Removed, unsupported"),
+    ]:
+        x = 0.515 * W + offset
+        y = 0.979 * H
+        ET.SubElement(
+            root,
+            tag("rect"),
+            {
+                "x": str(x),
+                "y": str(y - 14),
+                "width": "18",
+                "height": "14",
+                "fill": color,
+            },
+        )
+        text(root, x + 25, y, label, args.legend_size)
     caption = (
         f"Figure. GO attention patterns and PCRR evaluation. (a) All-aspect GO chord diagram from the supplied Full-model case; "
         "purple, blue and ochre denote BP, MF and CC. Colored arrows point from query to history key, with width encoding "
@@ -494,7 +518,8 @@ def main():
         "Colors show joint protein/GO-softmax attention in percent; gray cells are causally masked. "
         "(c) PCRR Fig.5 original panel (a), showing the unchanged bootstrap distributions of weighted F score "
         "(F_w) for w/o PCRR and OntoGAR in MF, BP and CC; diamonds retain the source point estimates. "
-        "(d) GO ontology subgraph for the selected PCRR case from Fig.5 panel (c). "
+        "(d) PCRR Fig.5 original panel (c), retaining the selected case ontology subgraph and source node styling: "
+        "blue, retained terms; pink, added unsupported terms; green with dashed outlines, removed unsupported terms. "
         "Panels (a,b) are case-level illustrations, whereas (c) summarizes the PCRR evaluation; no scientific values were recomputed."
     )
     (out / "caption.txt").write_text(caption + "\n", encoding="utf-8")
@@ -528,7 +553,9 @@ def main():
         typography=dict(
             family="Arial",
             body_pt=args.font_size,
+            axis_pt=args.axis_size,
             heading_pt=args.heading_size,
+            legend_pt=args.legend_size,
             panel_pt=args.panel_size,
         ),
         renderer=renderer,

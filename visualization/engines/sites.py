@@ -261,7 +261,7 @@ def main():
     pocket_radius = max(
         np.max(np.abs(np.array([ca[mapping[p]] for p in labels]) - focus)) + 3, 8
     )
-    fig = plt.figure(figsize=(12, 7.5))
+    fig = plt.figure(figsize=(19.0, 12.0))
     ax = fig.add_axes([0.085, 0.785, 0.89, 0.165])
     ax.fill_between(
         frame.index, 0, frame.activation, color="#3b80ad", alpha=0.23, linewidth=0
@@ -309,7 +309,7 @@ def main():
         spine.set_linewidth(0.65)
     for spine in ax.spines.values():
         spine.set_color("#c8c8c8")
-    fig.text(0.015, 0.958, "(a)", fontsize=19, fontweight="bold", va="bottom")
+    fig.text(0.015, 0.958, "(a)", fontsize=26, fontweight="bold", va="bottom")
     ax.legend(
         loc="upper right",
         frameon=True,
@@ -470,7 +470,7 @@ def main():
             col_x0 + 0.022,
             header_y,
             f"({'bcd'[i]})",
-            fontsize=18,
+            fontsize=26,
             fontweight="bold",
             va="bottom",
             ha="left",
@@ -479,7 +479,7 @@ def main():
             col_x0 + col_w / 2 + 0.015,
             header_y,
             panel["name"],
-            fontsize=18,
+            fontsize=19,
             fontweight="bold",
             va="bottom",
             ha="center",
@@ -568,7 +568,7 @@ def main():
                 legend_pt=19,
                 axis_label_pt=18,
                 tick_annotation_pt=16,
-                panel_label_pt=19,
+                panel_label_pt=26,
                 titles_bold=True,
                 reference="scripts/visualization/plot_interlabelgo_combined.py",
             ),

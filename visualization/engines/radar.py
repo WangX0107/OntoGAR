@@ -39,10 +39,12 @@ RING_LABELS = {
     "Freq-low": "Low freq.",
 }
 
-# Match compose_ogad_pcrr_panel.py: Arial body 16, heading 19,
+# Unified manuscript typography: Arial body 16, axis 18, heading & legend 19,
 # bold parenthesized panel letters 26 pt. Geometry and scores are unchanged.
 BODY_FONT_SIZE = 16
+AXIS_FONT_SIZE = 18
 HEADING_FONT_SIZE = 19
+LEGEND_FONT_SIZE = 19
 PANEL_FONT_SIZE = 26
 
 
@@ -146,6 +148,7 @@ def plot_reference(
     scale_scope="panel",
     radial_transform="power",
     stretch_limit=2.0,
+    save_outputs=True,
 ):
     """Shared method mapping on each axis; axis or panel scope is explicit."""
     if scale_scope not in ("axis", "panel"):
@@ -160,6 +163,30 @@ def plot_reference(
         raise ValueError("Bounded density transformation requires a shared panel scale")
     if not np.isfinite(radial_power) or radial_power <= 0:
         raise ValueError("--radial-power must be positive and finite")
+    source = Path(source)
+    if source.is_dir():
+        source = source / "stratified_metrics.tsv"
+    source_table = pd.read_csv(source, sep="\t")
+    axis_labels = {}
+    if "axis_label" in source_table:
+        labeled = source_table[["aspect", "bin", "axis_label"]].drop_duplicates()
+        expected = {
+            (aspect, group)
+            for aspect in ("BP", "CC", "MF")
+            for group in core.DEPTH_FREQUENCY_BINS
+        }
+        if (
+            labeled.axis_label.isna().any()
+            or labeled.duplicated(["aspect", "bin"]).any()
+            or set(zip(labeled.aspect, labeled.bin)) != expected
+        ):
+            raise ValueError(
+                "Expected one axis label per aspect and bin, shared across the models"
+            )
+        axis_labels = {
+            (aspect, group): label
+            for aspect, group, label in labeled.itertuples(index=False, name=None)
+        }
     output = Path(output)
     bold_font = (
         Path(font_file).parent if font_file else ROOT / "fonts"
@@ -188,7 +215,7 @@ def plot_reference(
             target.update(snapshot)
 
     plt.rcParams.update(
-        {"font.size": BODY_FONT_SIZE, "legend.fontsize": BODY_FONT_SIZE}
+        {"font.size": BODY_FONT_SIZE, "legend.fontsize": LEGEND_FONT_SIZE}
     )
     fig.set_size_inches(20, 14.8)
     fig.subplots_adjust(
@@ -197,6 +224,11 @@ def plot_reference(
     audit_path = output / "composite_radar_coordinates.tsv"
     audit = pd.read_csv(audit_path, sep="\t")
     audit = audit.rename(columns={"tick_step": "linear_bound_tick_step"})
+    if axis_labels:
+        audit["axis_label"] = [
+            axis_labels[(aspect, group)]
+            for aspect, group in zip(audit.aspect, audit.bin)
+        ]
     audit["linear_radius"] = audit["radius"]
     audit["radial_power"] = radial_power
     audit["scale"] = (
@@ -390,10 +422,13 @@ def plot_reference(
                 rotation += 180
             if rotation < -90:
                 rotation += 180
+            axis_label = axis_labels.get((aspect, group), RING_LABELS[group])
+            if group.startswith("Freq-"):
+                axis_label = axis_label.replace(">=", "≥").replace("-", "–")
             ax.text(
                 theta,
                 1.09,
-                RING_LABELS[group],
+                axis_label,
                 transform=ax.get_xaxis_transform(),
                 rotation=rotation,
                 rotation_mode="anchor",
@@ -432,11 +467,11 @@ def plot_reference(
         ax.text(
             0.5,
             1.24,
-            "Fmax" if i < 3 else "wSmin",
+            "Fmax" if i < 3 else "Smin",
             transform=ax.transAxes,
             ha="center",
             va="bottom",
-            fontsize=BODY_FONT_SIZE,
+            fontsize=AXIS_FONT_SIZE,
         )
 
     for legend in list(fig.legends):
@@ -450,7 +485,7 @@ def plot_reference(
             marker=MARKERS[m],
             linestyle=STYLES[m],
             linewidth=2.4 if m == "OntoGAR" else 1.2,
-            markersize=6,
+            markersize=7,
             markerfacecolor=COLORS[m] if m == "OntoGAR" else "white",
             label=core.DISPLAY_NAMES.get(m, m),
         )
@@ -462,6 +497,7 @@ def plot_reference(
         bbox_to_anchor=(0.5, 0.995),
         ncol=4,
         frameon=False,
+        fontsize=LEGEND_FONT_SIZE,
         handlelength=2.5,
         columnspacing=2.4,
     )
@@ -519,15 +555,16 @@ def plot_reference(
         ),
         encoding="utf-8",
     )
-    from common import save_publication
+    if save_outputs:
+        from common import save_publication
 
-    save_publication(
-        fig,
-        output,
-        "models_radar",
-        dpi=max(int(png_dpi), 300),
-        extra_formats=("svg", "png"),
-        close=True,
-    )
-    print(f"Saved publication TIFF/EPS/PDF (+SVG/PNG) in {output.resolve()}")
+        save_publication(
+            fig,
+            output,
+            "models_radar",
+            dpi=max(int(png_dpi), 300),
+            extra_formats=("svg", "png"),
+            close=True,
+        )
+        print(f"Saved publication TIFF/EPS/PDF (+SVG/PNG) in {output.resolve()}")
     return fig

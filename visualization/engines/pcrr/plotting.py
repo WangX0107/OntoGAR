@@ -114,9 +114,9 @@ def render(data, out, font_file=None, dpi=300):
     def panel(spec, label):
         b = spec.get_position(fig)
         fig.text(
-            b.x0 - 0.036,
+            b.x0 - 0.044,
             b.y1 + 0.023,
-            label,
+            f"({label})",
             fontsize=26,
             fontweight="bold",
             va="bottom",

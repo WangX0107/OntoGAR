@@ -382,13 +382,13 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
     matplotlib.rcParams.update(
         {
             "font.family": "Arial",
-            "font.size": 15,
-            "axes.titlesize": 18,
+            "font.size": 16,
+            "axes.titlesize": 19,
             "axes.titleweight": "bold",
-            "axes.labelsize": 17,
-            "xtick.labelsize": 15,
-            "ytick.labelsize": 15,
-            "legend.fontsize": 17,
+            "axes.labelsize": 18,
+            "xtick.labelsize": 16,
+            "ytick.labelsize": 16,
+            "legend.fontsize": 19,
             "pdf.fonttype": 42,
             "ps.fonttype": 42,
             "svg.fonttype": "none",
@@ -425,8 +425,9 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
         )
     )
 
-    # Compact 1/2 A4 page layout: 12.0 x 7.6 in (H/W = 0.633, vs original 12.0 x 9.8 in)
-    fig = plt.figure(figsize=(12.0, 7.6), facecolor="white")
+    # Unified manuscript full-width canvas (19.0 x 12.0 in, preserving 12.0:7.6 aspect ratio)
+    fig_w, fig_h = 19.0, 12.0
+    fig = plt.figure(figsize=(fig_w, fig_h), facecolor="white")
     ax = fig.add_axes([0.085, 0.785, 0.89, 0.165])
     ax.fill_between(
         frame.index, 0, frame.activation, color="#3b80ad", alpha=0.23, linewidth=0
@@ -435,7 +436,7 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
         frame.index,
         frame.activation,
         color="#3b80ad",
-        linewidth=1.15,
+        linewidth=1.5,
         label="OGAD contribution score",
         zorder=3,
     )
@@ -443,17 +444,17 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
         float(frame.activation.mean()),
         color="#a7a7a7",
         linestyle="--",
-        linewidth=0.75,
+        linewidth=1.0,
         zorder=2,
     )
     ax.scatter(
         sorted(sites),
         [float(frame.loc[p, "activation"]) for p in sorted(sites)],
         marker="o",
-        s=28,
+        s=48,
         facecolors="#d51e41",
         edgecolors="#202020",
-        linewidths=0.85,
+        linewidths=1.0,
         label="BioLiP consensus site",
         zorder=5,
     )
@@ -466,23 +467,23 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
     ax.set_yticks(np.arange(0, 1.01, 0.2))
     ax.set_yticklabels([f"{v:.1f}" for v in np.arange(0, 1.01, 0.2)])
     ax.set_xticks(np.arange(0, 221, 25))
-    ax.tick_params(labelsize=15, width=0.65, length=3)
-    ax.xaxis.label.set_size(17)
-    ax.yaxis.label.set_size(17)
-    ax.xaxis.labelpad = 6
+    ax.tick_params(labelsize=16, width=0.9, length=4)
+    ax.xaxis.label.set_size(18)
+    ax.yaxis.label.set_size(18)
+    ax.xaxis.labelpad = 8
     for spine in ax.spines.values():
-        spine.set_linewidth(0.65)
+        spine.set_linewidth(0.9)
         spine.set_color("#c8c8c8")
-    fig.text(0.015, 0.955, "(a)", fontsize=18, fontweight="bold", va="bottom")
+    fig.text(0.015, 0.955, "(a)", fontsize=26, fontweight="bold", va="bottom")
     ax.legend(
         loc="upper right",
         frameon=True,
         facecolor="white",
         edgecolor="#d0d0d0",
-        fontsize=16,
-        handlelength=1.5,
-        labelspacing=0.25,
-        borderpad=0.3,
+        fontsize=19,
+        handlelength=1.6,
+        labelspacing=0.3,
+        borderpad=0.35,
         framealpha=0.95,
     )
     ax.text(
@@ -490,7 +491,7 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
         0.83,
         "P25228 (Rab3)",
         transform=ax.transAxes,
-        fontsize=18,
+        fontsize=19,
         color="#111111",
         fontweight="bold",
     )
@@ -537,7 +538,7 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
                 geometry=draw_geom,
                 zoom=1.05,
                 ligand_color="#e7b416",
-                ligand_point_size=13,
+                ligand_point_size=19,
             )
             for pos in top:
                 if pos not in reverse or reverse[pos] not in draw_geom[0]:
@@ -546,10 +547,10 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
                 value = float(frame.loc[pos, "activation"])
                 ax3.scatter(
                     *xyz,
-                    s=12 + 20 * value,
+                    s=18 + 30 * value,
                     c=[cmap(norm(value))],
                     edgecolors="white",
-                    linewidths=0.35,
+                    linewidths=0.45,
                     depthshade=False,
                     zorder=7,
                 )
@@ -559,10 +560,10 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
             xyz = np.array([geom[0][reverse[p]] for p in available])
             ax3.scatter(
                 *xyz.T,
-                s=11 if level == 0 else 21,
+                s=18 if level == 0 else 34,
                 facecolors="none",
                 edgecolors="#303030",
-                linewidths=0.7,
+                linewidths=0.9,
                 depthshade=False,
                 zorder=8,
             )
@@ -587,13 +588,13 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
                         if bonds:
                             ax3.add_collection3d(
                                 Line3DCollection(
-                                    bonds, colors=[color], linewidths=3.2, zorder=10
+                                    bonds, colors=[color], linewidths=4.5, zorder=10
                                 )
                             )
                         ax3.text(
                             *point,
                             f" {frame.loc[pos, 'amino_acid']}{pos}",
-                            fontsize=15,
+                            fontsize=16,
                             color="#222222",
                             zorder=12,
                             bbox=dict(
@@ -627,7 +628,7 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
             col_x0 + 0.022,
             header_y,
             f"({'bcd'[i]})",
-            fontsize=18,
+            fontsize=26,
             fontweight="bold",
             va="bottom",
             ha="left",
@@ -636,7 +637,7 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
             col_x0 + col_w / 2 + 0.015,
             header_y,
             panel["name"],
-            fontsize=18,
+            fontsize=19,
             fontweight="bold",
             va="bottom",
             ha="center",
@@ -649,9 +650,9 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
         )
         center = fig.transFigure.inverted().transform(midpoint)
         # Keep the zoom rim square in physical inches
-        box_in = min(bounds.width * 12.0, bounds.height * 7.6) * 0.93
-        half_width = (box_in / 12.0) / 2.0
-        half_height = (box_in / 7.6) / 2.0
+        box_in = min(bounds.width * fig_w, bounds.height * fig_h) * 0.93
+        half_width = (box_in / fig_w) / 2.0
+        half_height = (box_in / fig_h) / 2.0
         source_width = 2 * half_width / scale
         source_height = 2 * half_height / scale
         source = Rectangle(
@@ -710,7 +711,7 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
     cb = fig.colorbar(
         plt.cm.ScalarMappable(cmap=cmap, norm=norm), cax=cax, orientation="horizontal"
     )
-    cb.ax.tick_params(labelsize=15)
+    cb.ax.tick_params(labelsize=16)
 
     save_publication(
         fig, out, "rab3_main_case", dpi=dpi, extra_formats=("png", "svg"), close=True
@@ -720,7 +721,7 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
         dict(
             case_sha256=data["case_sha256"],
             scores_sha256=data["scores_sha256"],
-            figure_inches=[12.0, 7.6],
+            figure_inches=[fig_w, fig_h],
             dpi=dpi,
             magnifier_projection_audit=roi_audit,
             elevation=elev,
@@ -733,7 +734,7 @@ def render_embedded(out_dir, dpi=300, font_dir=None, elevation=None, azimuth=Non
             embedded_source=True,
         ),
     )
-    print(f"Rendered native 1/2-A4 rab3_main_case (12.0 x 7.6 in, {dpi} dpi) in {out.resolve()}")
+    print(f"Rendered rab3_main_case ({fig_w:.1f} x {fig_h:.1f} in, {dpi} dpi) in {out.resolve()}")
 
 
 def main():

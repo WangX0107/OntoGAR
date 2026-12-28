@@ -25,7 +25,7 @@ BADGE_TEXT_COLORS = ("white", "white", "white", "white", "#1a1a1a", "#1a1a1a", "
 
 
 def render_case(case, out, font, dpi):
-    """Reference style: crisp Arial 15 pt node text, clear Methods badges, generous box padding."""
+    """Unified manuscript typography: Arial 16 pt node text, 19 pt legend, generous box padding."""
     matplotlib.rcParams.update(
         {
             "font.family": "sans-serif",
@@ -35,24 +35,25 @@ def render_case(case, out, font, dpi):
             "svg.fonttype": "none",
         }
     )
-    props = FontProperties(family=font, size=15)
-    header_props = FontProperties(family=font, size=15, weight="bold")
+    props = FontProperties(family=font, size=16)
+    header_props = FontProperties(family=font, size=16, weight="bold")
+    legend_props = FontProperties(family=font, size=19)
     measurer = TextToPath()
     width = lambda s, p=props: measurer.get_text_width_height_descent(s, p, False)[0] / 72
     nodes = case["nodes"]
     edges = case["edges"]
     labels = {}
     sizes = {}
-    header_h = 0.38
-    methods_h = 0.38
-    badge_step = 0.295
-    methods_gap = 0.12
+    header_h = 0.42
+    methods_h = 0.42
+    badge_step = 0.32
+    methods_gap = 0.13
     for g, n in nodes.items():
         label = "\n".join(textwrap.wrap(n["name"].replace("_", " "), 28))
         lines = label.splitlines()
         header = f"{g} ({n['ia']:.2f})"
         row_width = (
-            width("Methods:") + methods_gap + len(n["methods"]) * badge_step
+            width("Methods:", header_props) + methods_gap + len(n["methods"]) * badge_step
             if n["methods"]
             else width("Methods: No predictions")
         )
@@ -60,8 +61,8 @@ def render_case(case, out, font, dpi):
             width(header, header_props),
             max(width(line) for line in lines),
             row_width,
-        ) + 0.36
-        h = header_h + methods_h + len(lines) * 0.26 + 0.18
+        ) + 0.40
+        h = header_h + methods_h + len(lines) * 0.28 + 0.20
         labels[g] = label
         sizes[g] = (w, h)
     dot = [
@@ -89,9 +90,10 @@ def render_case(case, out, font, dpi):
         elif kind == "edge":
             coords = list(map(float, v[3 : 3 + 2 * int(v[2])]))
             paths[v[0], v[1]] = list(zip(coords[::2], coords[1::2]))
-    legend_w = 2.9
-    margin = 0.18
-    h = max(gh, 3.8) + 2 * margin
+    legend_w = max(3.6, max(width(m, legend_props) for m in METHODS) + 0.85)
+    margin = 0.20
+    min_h = 5.0
+    h = max(gh, min_h) + 2 * margin
     fig = plt.figure(figsize=(gw + legend_w + 2 * margin, h), facecolor="white")
     ax = fig.add_axes(
         [0, 0, 1, 1], xlim=(-legend_w - margin, gw + margin), ylim=(-margin, h - margin)
@@ -149,7 +151,7 @@ def render_case(case, out, font, dpi):
             ha="center",
             va="center",
             color="white",
-            fontsize=15,
+            fontsize=16,
             fontweight="bold",
             fontfamily=font,
             zorder=4,
@@ -160,7 +162,7 @@ def render_case(case, out, font, dpi):
             labels[g],
             ha="center",
             va="center",
-            fontsize=15,
+            fontsize=16,
             fontfamily=font,
             linespacing=1.12,
             zorder=4,
@@ -174,12 +176,12 @@ def render_case(case, out, font, dpi):
                 "Methods: No predictions",
                 ha="center",
                 va="center",
-                fontsize=14,
+                fontsize=16,
                 fontfamily=font,
                 zorder=4,
             )
         else:
-            label_w = width("Methods:")
+            label_w = width("Methods:", header_props)
             span = label_w + methods_gap + badge_step * len(hits)
             start = x - span / 2
             ax.text(
@@ -188,7 +190,7 @@ def render_case(case, out, font, dpi):
                 "Methods:",
                 ha="left",
                 va="center",
-                fontsize=14.5,
+                fontsize=16,
                 fontweight="bold",
                 fontfamily=font,
                 color="#222222",
@@ -200,7 +202,7 @@ def render_case(case, out, font, dpi):
                     start + label_w + methods_gap + (j + 0.5) * badge_step,
                     row_y,
                     chr(65 + i),
-                    fontsize=12,
+                    fontsize=13,
                     fontweight="bold",
                     fontfamily=font,
                     color=BADGE_TEXT_COLORS[i],
@@ -211,27 +213,28 @@ def render_case(case, out, font, dpi):
                     ),
                     zorder=5,
                 )
+    top_legend_y = max(gh, min_h) - 0.22
     for i, m in enumerate(METHODS):
-        y = max(gh, 3.8) - 0.18 - 0.38 * i
+        y = top_legend_y - 0.48 * i
         ax.text(
-            -legend_w + 0.16,
+            -legend_w + 0.22,
             y,
             chr(65 + i),
             ha="center",
             va="center",
-            fontsize=12,
+            fontsize=14,
             fontweight="bold",
             fontfamily=font,
             color=BADGE_TEXT_COLORS[i],
-            bbox=dict(boxstyle="circle,pad=.18", fc=COLORS[i], ec="#222222", lw=0.6),
+            bbox=dict(boxstyle="circle,pad=.20", fc=COLORS[i], ec="#222222", lw=0.6),
         )
-        ax.text(-legend_w + 0.38, y, m, fontsize=13, fontfamily=font, va="center")
+        ax.text(-legend_w + 0.52, y, m, fontsize=19, fontfamily=font, va="center")
     for i, (rel, style) in enumerate((("is_a", "-"), ("part_of", "--"))):
-        y = max(gh, 3.8) - 3.15 - 0.32 * i
+        y = top_legend_y - 0.48 * len(METHODS) - 0.35 - 0.44 * i
         ax.plot(
-            [-legend_w + 0.03, -legend_w + 0.49], [y, y], style, color="black", lw=0.95
+            [-legend_w + 0.04, -legend_w + 0.56], [y, y], style, color="black", lw=1.1
         )
-        ax.text(-legend_w + 0.60, y, rel, fontsize=12, fontfamily=font, va="center")
+        ax.text(-legend_w + 0.68, y, rel, fontsize=19, fontfamily=font, va="center")
     gene = (
         re.sub(r"[^A-Za-z0-9_.-]+", "_", case["gene"]).strip("_.") or case["protein_id"]
     )
