@@ -1,4 +1,4 @@
-"""End-to-end test: render all 8 embedded figure scripts and verify TIFF/PDF/EPS outputs."""
+"""End-to-end test: render all 9 embedded figure scripts and verify TIFF/PDF/EPS outputs."""
 
 import subprocess
 import sys
@@ -14,7 +14,7 @@ def main():
     subprocess.run([sys.executable, str(VIS / "render_all_figures.py")], check=True)
     sub = VIS / "outputs/submission_figures"
     stems = sorted({p.stem for p in sub.iterdir() if p.is_file()})
-    assert len(stems) == 23, f"Expected 23 standalone figures, got {len(stems)}: {stems}"
+    assert len(stems) == 24, f"Expected 24 standalone figures, got {len(stems)}: {stems}"
     for stem in stems:
         tiff = sub / f"{stem}.tiff"
         pdf = sub / f"{stem}.pdf"
@@ -26,7 +26,7 @@ def main():
             dx, dy = float(im.info["dpi"][0]), float(im.info["dpi"][1])
             assert dx >= 300 and dy >= 300, f"DPI < 300 for {stem}: {(dx, dy)}"
             assert im.mode == "RGB", f"TIFF not RGB for {stem}: {im.mode}"
-    print(f"[PASS] All {len(stems)} standalone figures (69 TIFF/PDF/EPS files) generated and verified!")
+    print(f"[PASS] All {len(stems)} standalone figures ({len(stems) * 3} TIFF/PDF/EPS files) generated and verified!")
 
 
 if __name__ == "__main__":

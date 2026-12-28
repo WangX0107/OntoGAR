@@ -31,11 +31,12 @@ OntoGAR_public_release/
 │   │   └── decoding_cache.py           # Autoregressive KV decoding cache
 │   └── utils/                          # GO graph builder, depth sorter, organism mapper & CAFA utils
 ├── visualization/
-│   ├── render_all_figures.py           # One-command reproduction of all 23 manuscript figures
+│   ├── render_all_figures.py           # One-command reproduction of all 24 manuscript figures
 │   ├── common.py                       # Publication export (TIFF >= 300 dpi, PDF, EPS)
 │   ├── plot_performance.py             # Overall Fmax / wFmax / Smin / wSmin figure
 │   ├── plot_homology.py                # Homology-stratified curves (BP / CC / MF)
 │   ├── plot_radar.py                   # Depth & frequency stratified radar plots (600 dpi)
+│   ├── plot_radar_homology.py          # Composite Fmax radar + homology wFmax figure (600 dpi)
 │   ├── plot_go_cases.py                # 9 GO case DAG figures
 │   ├── plot_attention.py               # OGAD attention heatmaps & chord diagrams (350 dpi)
 │   ├── plot_pcrr.py                    # PCRR bootstrap & GO revision case panels
@@ -45,7 +46,7 @@ OntoGAR_public_release/
 │   └── fonts/                          # Bundled Arial regular & bold TTF fonts
 └── tests/
     ├── test_model_structure.py         # Model, loss & config structure verification
-    └── test_figures.py                 # End-to-end verification of all 23 figures (69 files)
+    └── test_figures.py                 # End-to-end verification of all 24 figures (72 files)
 ```
 
 ## 1. Environment Setup
@@ -118,10 +119,10 @@ python tests/test_model_structure.py
 All evaluated manuscript results are embedded directly in `visualization/`, requiring no external result files or GPU. Outputs are exported as publication-grade standalone **TIFF (≥ 300 dpi)**, **PDF**, and **EPS** files under `visualization/outputs/submission_figures/`:
 
 ```bash
-# Reproduce all 23 manuscript figures
+# Reproduce all 24 manuscript figures
 python visualization/render_all_figures.py
 
-# Or run an individual figure script (plot_performance | plot_homology | plot_radar | plot_go_cases | plot_attention | plot_pcrr | plot_modules | plot_sites)
+# Or run an individual figure script (plot_performance | plot_homology | plot_radar | plot_radar_homology | plot_go_cases | plot_attention | plot_pcrr | plot_modules | plot_sites)
 python visualization/plot_performance.py
 
 # End-to-end automated figure verification
