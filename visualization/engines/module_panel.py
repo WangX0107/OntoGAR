@@ -154,11 +154,14 @@ def style_fonts(group, scale, body, heading, axis=18):
             size = body * (0.78 if node.tag == tag("tspan") and original < 15 else 1)
         style = re.sub(r"font-family:[^;]+;?", "", style)
         style = re.sub(r"font-size:[^;]+;?", "", style)
-        # Source transforms scale geometry; inverse scale keeps final point sizes equal.
+        # Inverse-scale keeps final point sizes equal when scaling up, while
+        # capping at native SVG size when scaling down prevents left-anchored
+        # Matplotlib text from overflowing boxes or colliding with heatmap cells.
+        rendered = min(size / scale, original)
         node.set(
             "style",
             style.rstrip(";")
-            + f";font-family:Arial,Helvetica,sans-serif;font-size:{size/scale:.6f}px",
+            + f";font-family:Arial,Helvetica,sans-serif;font-size:{rendered:.6f}px",
         )
 
 
@@ -346,8 +349,8 @@ def main():
     p.add_argument("--reference", type=Path, default=Path("reference.png"))
     p.add_argument("--output", type=Path, required=True)
     p.add_argument("--aspect", choices=["BP", "MF", "CC"], default="BP")
-    p.add_argument("--width", type=float, default=1800)
-    p.add_argument("--height", type=float, default=1460)
+    p.add_argument("--width", type=float, default=1584)
+    p.add_argument("--height", type=float, default=1020)
     p.add_argument("--font-size", type=float, default=16)
     p.add_argument("--axis-size", type=float, default=18)
     p.add_argument("--heading-size", type=float, default=19)
@@ -423,10 +426,10 @@ def main():
         ET.SubElement(definitions, tag("style")).text = "\n".join(rules)
     W, H = args.width, args.height
     boxes = [
-        (0.025 * W, 0.045 * H, 0.56 * W, 0.40 * H),
-        (0.60 * W, 0.045 * H, 0.375 * W, 0.42 * H),
-        (0.035 * W, 0.54 * H, 0.48 * W, 0.415 * H),
-        (0.57 * W, 0.54 * H, 0.40 * W, 0.415 * H),
+        (0.012 * W, 0.016 * H, 0.605 * W, 0.495 * H),
+        (0.625 * W, 0.014 * H, 0.365 * W, 0.500 * H),
+        (0.020 * W, 0.562 * H, 0.485 * W, 0.410 * H),
+        (0.525 * W, 0.545 * H, 0.460 * W, 0.422 * H),
     ]
     audit = []
     heatmap_conversion = []
@@ -464,40 +467,40 @@ def main():
     )
     for i, (x, y) in enumerate(
         [
-            (0.018 * W, 0.032 * H),
-            (0.59 * W, 0.032 * H),
-            (0.018 * W, 0.51 * H),
-            (0.55 * W, 0.51 * H),
+            (0.012 * W, 0.034 * H),
+            (0.618 * W, 0.034 * H),
+            (0.012 * W, 0.565 * H),
+            (0.520 * W, 0.565 * H),
         ]
     ):
         text(root, x, y, "(" + chr(97 + i) + ")", args.panel_size, "bold")
     # Necessary legends, kept outside scientific glyphs, as in the reference.
     for offset, color, label in [
         (0, "#7560A9", "BP"),
-        (110, "#2B83BA", "MF"),
-        (220, "#B7812C", "CC"),
+        (105, "#2B83BA", "MF"),
+        (210, "#B7812C", "CC"),
     ]:
         ET.SubElement(
             root,
             tag("line"),
             {
-                "x1": str(0.175 * W + offset),
-                "x2": str(0.175 * W + offset + 26),
-                "y1": str(0.485 * H),
-                "y2": str(0.485 * H),
+                "x1": str(0.205 * W + offset),
+                "x2": str(0.205 * W + offset + 26),
+                "y1": str(0.528 * H),
+                "y2": str(0.528 * H),
                 "stroke": color,
                 "stroke-width": "4",
             },
         )
-        text(root, 0.175 * W + offset + 34, 0.485 * H + 7, label, args.legend_size)
-    text(root, 0.76 * W, 0.485 * H, "Attention (%)", args.axis_size)
+        text(root, 0.205 * W + offset + 34, 0.528 * H + 7, label, args.legend_size)
+    text(root, 0.775 * W, 0.534 * H, "Attention (%)", args.axis_size)
     for offset, color, label in [
         (0, "#b1d0e2", "Retained"),
-        (190, "#e9bcc6", "Added, unsupported"),
-        (490, "#9bd0c7", "Removed, unsupported"),
+        (175, "#e9bcc6", "Added, unsupported"),
+        (455, "#9bd0c7", "Removed, unsupported"),
     ]:
-        x = 0.515 * W + offset
-        y = 0.979 * H
+        x = 0.525 * W + offset
+        y = 0.988 * H
         ET.SubElement(
             root,
             tag("rect"),
@@ -509,7 +512,7 @@ def main():
                 "fill": color,
             },
         )
-        text(root, x + 25, y, label, args.legend_size)
+        text(root, x + 24, y, label, args.legend_size)
     caption = (
         f"Figure. GO attention patterns and PCRR evaluation. (a) All-aspect GO chord diagram from the supplied Full-model case; "
         "purple, blue and ochre denote BP, MF and CC. Colored arrows point from query to history key, with width encoding "
